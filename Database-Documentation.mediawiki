@@ -1,5 +1,5 @@
 ''Example Action:''
-    ''Example change to 'table'''
+    Example change to 'table'
 
 Create new record:
     Insert into 'chchchanges'
