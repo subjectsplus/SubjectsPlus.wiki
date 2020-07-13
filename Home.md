@@ -19,3 +19,7 @@ Find out more about the latest version of SubjectsPlus 4!  Released July 2020.
 
 ## Sites using SubjectsPlus
 * [[Sites using SubjectsPlus]] -- A listing of SP sites that we are aware of
+
+## In the News
+This is a spot to capture articles/posts about SubjectsPlus
+* [[SubjectsPlus in the News]]
