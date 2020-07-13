@@ -17,4 +17,4 @@ Coming soon.  For now, visit the old-fashioned wiki:  [Ye Olde SP Wiki](http://s
 * Tips for Site Admins 4.0
 * Using the API
 * [[Database Documentation]]
-* Troubleshooting 4.0
+* [[Troubleshooting 4.0]]
