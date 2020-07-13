@@ -1,5 +1,7 @@
 ## Fresh Install
 
+Click the image below or visit [http://www.youtube.com/watch?v=DtbQiVuQ15M](http://www.youtube.com/watch?v=DtbQiVuQ15M) to see the informative and sometimes whispery installation video.
+
 [![SP Installation Demo](http://img.youtube.com/vi/DtbQiVuQ15M/0.jpg)](http://www.youtube.com/watch?v=DtbQiVuQ15M "SubjectsPlus 4.x Installation")
 
 * Download the files from GitHub -- as of right now they are available at https://github.com/subjectsplus/SubjectsPlus/releases. You can either download a zip (look for download button), or use Git to clone to your server.
