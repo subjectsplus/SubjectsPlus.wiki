@@ -1,8 +1,6 @@
 (See the changelog for additional details:  https://github.com/subjectsplus/SubjectsPlus/blob/master/CHANGELOG.md )
 
-
-
-=== New Default Theme: SPLux ===
+### New Default Theme: SPLux
 
 The new default theme (splux) comes in 3 color scheme variants, each associated to a CSS file. To get started:
 
@@ -42,8 +40,7 @@ If you just wanted to use the splux option, you would remove default (and the co
 6. The new CSS files are uncompressed allowing you to make edits or create your own color scheme variant.
 
 
-
-=== Disabled CKEditor plugins ===
+## Disabled CKEditor plugins
 
 CKEditor plugins are now disabled by default. This means that the following buttons will not work on the Default Box pluslet when you update to the latest version of SubjectsPlus:
 
@@ -68,7 +65,7 @@ Line 29:  // { name: 'subjectsplus', groups: [ 'subsplus_resource', 'subsplus_as
 Line 48: // ['subsplus_resource', 'subsplus_asset' , 'subsplus_faq' , 'subsplus_cat_link', 'Abbr']
 
 
-=== Guides not being added to collections ===
+## Guides not being added to collections
 
 Github Issue number 1416
 
@@ -83,24 +80,24 @@ ALTER TABLE collection_subject;
 ALTER sort SET DEFAULT 0;
 
 
-=== Layout Updates ===
+## Layout Updates
 
 To change a section layout the section must be selected first.
  
-===== What you see if you have not selected a section =====
+### What you see if you have not selected a section 
 
 
 [[File:Layout-box.png|thumb|center]]
 
 
-===== Select a Section =====
+### Select a Section 
 
 To activate the Layout flyout choices click the arrows button on the appropriate section
 
 ![Select a section](https://github.com/agdarby/agdarby.github.io/blob/master/wiki-images/300px-Activate-layout.png)
 
 
-===== Choose a Layout =====
+### Choose a Layout 
 
 Choose layout
 
@@ -108,7 +105,7 @@ Choose layout
 [[File:Choose-layout.png|thumb|center]]
 
 
-=== Chat Pluslet ===
+## Chat Pluslet
 
 
 A LibraryH3lp has been added. 
@@ -116,11 +113,11 @@ A LibraryH3lp has been added.
 To enable it go to Admin > Config Site > API
 
 
-===== Chat Config Settings =====
+### Chat Config Settings
 
 
 [[File:Chat-config-form.png|thumb|center]]
 
-===== Chat Pluslet View =====
+### Chat Pluslet View 
 
 [[File:Chat.png|thumb|center]]
