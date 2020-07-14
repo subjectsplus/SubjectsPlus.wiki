@@ -97,8 +97,8 @@ To change a section layout the section must be selected first.
 
 To activate the Layout flyout choices click the arrows button on the appropriate section
 
+![Select a section](https://github.com/agdarby/agdarby.github.io/blob/master/wiki-images/300px-Activate-layout.png)
 
-[[File:Activate-layout.png|thumb|center]]
 
 ===== Choose a Layout =====
 
