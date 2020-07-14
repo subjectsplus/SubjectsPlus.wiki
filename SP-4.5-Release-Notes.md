@@ -96,23 +96,18 @@ To activate the Layout flyout choices click the arrows button on the appropriate
 
 Choose layout
 
-
-[[File:Choose-layout.png|thumb|center]]
-
+![choose layout](https://github.com/agdarby/agdarby.github.io/blob/master/wiki-images/300px-Choose-layout.png)
 
 ## Chat Pluslet
 
-
-A LibraryH3lp has been added. 
+A LibraryH3lp pluslet has been added. 
 
 To enable it go to Admin > Config Site > API
 
-
 ### Chat Config Settings
 
-
-[[File:Chat-config-form.png|thumb|center]]
+![chat config form](https://github.com/agdarby/agdarby.github.io/blob/master/wiki-images/300px-Chat-config-form.png)
 
 ### Chat Pluslet View 
 
-[[File:Chat.png|thumb|center]]
+![chat](https://github.com/agdarby/agdarby.github.io/blob/master/wiki-images/300px-Chat.png)
