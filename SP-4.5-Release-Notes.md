@@ -22,10 +22,7 @@ subjects/guide.php
 
 2. Go to SP Control and navigate to Admin > Edit Config > Basic Settings > Appearance and put "splux" into the Use a Theme and Header Switcher area.  Hit save.
 
-
-[[File:Theme-switcher.png|thumb|left]]
-
-
+![theme switcher](https://github.com/agdarby/agdarby.github.io/blob/master/wiki-images/300px-Theme-switcher.png)
 
 In this case, you could switch between the default theme and the splux one on a per guide basis.  
 
