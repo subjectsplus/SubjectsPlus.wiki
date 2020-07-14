@@ -41,7 +41,7 @@ If you just wanted to use the splux option, you would remove default (and the co
 
 CKEditor plugins are now disabled by default. This means that the following buttons will not work on the Default Box pluslet when you update to the latest version of SubjectsPlus:
 
-[[File:Ckeditor-plugins.png|thumb|center]]
+![ckeditor plugins](https://github.com/agdarby/agdarby.github.io/blob/master/wiki-images/300px-Ckeditor-plugins.png)
 
 To enable them again go to these files and remove the die("Disabled!"); line at the top:
 
@@ -83,9 +83,7 @@ To change a section layout the section must be selected first.
  
 ### What you see if you have not selected a section 
 
-
-[[File:Layout-box.png|thumb|center]]
-
+![layout box](https://github.com/agdarby/agdarby.github.io/blob/master/wiki-images/300px-Layout-box.png)
 
 ### Select a Section 
 
