@@ -13,7 +13,7 @@ Perhaps "Base Path for CKEditor" in admin > config site is not set properly.  Do
 
 Check your MySQL version.  
 
-If you have MySQL 5.7 you must disable ONLY_FULL_GROUP_BY permanently. Please refer to this stack overflow issue: [https://stackoverflow.com/questions/23921117/disable-only-full-group-by]
+If you have MySQL 5.7 and up you must disable ONLY_FULL_GROUP_BY permanently. Please refer to this stack overflow issue: [https://stackoverflow.com/questions/23921117/disable-only-full-group-by]
 
 ==When I create a new user, I can't save their headshot!==
 It's probably a permission issue.  The assets/users/ folder must allow the webserver to write to it (in order to create the folder for a new user, and then load the headshot)
