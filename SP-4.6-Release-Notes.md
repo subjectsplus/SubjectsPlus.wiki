@@ -1,4 +1,4 @@
-# What's new in SubjectsPlus 5.6?
+# What's new in SubjectsPlus 4.6?
 
 See complete [changelog](https://github.com/subjectsplus/SubjectsPlus/blob/master/CHANGELOG.md).
 
