@@ -1,4 +1,6 @@
-# Changes
+# What's new in SubjectsPlus 5.6?
+
+See complete [changelog](https://github.com/subjectsplus/SubjectsPlus/blob/master/CHANGELOG.md).
 
 ## Theming support
 
@@ -21,3 +23,23 @@ Users with the _allguides_ permission may now check links for any and all\
 links rather than solely the guides the user has created.\
 [Issue #1469](https://github.com/subjectsplus/SubjectsPlus/issues/1469)\
 [Pull Request](https://github.com/subjectsplus/SubjectsPlus/pull/1470)
+
+## Bug Fixes
+
+### PDO Statement error
+
+Bug where users entering a new FAQ entry through the FAQ Pluslet resulted in a `PDOStatement Error` in `Control/Quierier.php`\
+has been fixed.\
+[Issue #1459](https://github.com/subjectsplus/SubjectsPlus/issues/1459)\
+[Pull Request](https://github.com/subjectsplus/SubjectsPlus/pull/1472)
+
+## Incorrect links for Guides
+
+Bug in which guide search results included incorrect links has been fixed.\
+[Issue #1447](https://github.com/subjectsplus/SubjectsPlus/issues/1447)\
+[Pull Request](https://github.com/subjectsplus/SubjectsPlus/pull/1448)
+
+## Removal of chmod usage
+Unnecessary usage of chmod in `Config.php` has been removed.\
+[Issue #1484](https://github.com/subjectsplus/SubjectsPlus/issues/1484)
+[Pull Request](https://github.com/subjectsplus/SubjectsPlus/pull/1485)
