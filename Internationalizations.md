@@ -1,0 +1,1 @@
+Details on how internationalization works in SP5.
