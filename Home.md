@@ -1,7 +1,7 @@
 Welcome to the SubjectsPlus wiki!  Not to be confused with the [SubjectsPlus Google Group](https://groups.google.com/forum/#!forum/subjectsplus).  If you have found a bug, or have an idea for an enhancement, please add it to the [Issues Tab](https://github.com/subjectsplus/SubjectsPlus/issues).
 
 ## SubjectsPlus 5.0
-We're working on it (Summer 2020)
+We're working on it (Fall 2021).  We'll start adding stub content here as we build.
 
 * [[Internationalization-5.x]]
 
