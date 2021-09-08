@@ -3,6 +3,8 @@ Welcome to the SubjectsPlus wiki!  Not to be confused with the [SubjectsPlus Goo
 ## SubjectsPlus 5.0
 We're working on it (Summer 2020)
 
+* [[Internationalization-5.x]]
+
 ## SubjectsPlus 4.5 Out Now
 
 Find out more about the latest version of SubjectsPlus 4!  Released July 2020.
