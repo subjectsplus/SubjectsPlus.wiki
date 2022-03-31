@@ -1,4 +1,6 @@
-## Changes
+## 02-04-22
+
+**Changes**
   
   - The "Load More" Record results are not infinite scroll, instead more results are loaded via an onclick.
   - Refactored the React directory structure so that best practices are followed.
@@ -11,15 +13,14 @@
   - Updated Twig templates and Styles for FAQs, Login, and Dashboard
   
 
-## Going Forward
+**Going Forward**
   - Begin work on Guides interface incorporating both the API and React components.
   - Guide Tabs will be a React component that are editable and able to be reordered via drag and drop.
     + This requires refactoring Symfony form approach to work with React components to display the form fields.
   - Implement a multi-select, autocomplete, filtered resutls React component for the FAQ subject associations and FAQ collections using React-Select library.
 
-## Screenshots
+**Screenshots**
 
-***
 <img width="1192" alt="Screen Shot 2022-02-04 at 1 45 11 PM" src="https://user-images.githubusercontent.com/10423452/161086090-3c02da10-5c56-405c-97e3-ea62f3349a38.png">
 
 <img width="1180" alt="Screen Shot 2022-02-04 at 1 45 19 PM" src="https://user-images.githubusercontent.com/10423452/161086148-950e1917-6bf6-4482-b74a-5dd2eecf33c2.png">
@@ -27,4 +28,25 @@
 <img width="492" alt="Screen Shot 2022-02-04 at 1 46 18 PM" src="https://user-images.githubusercontent.com/10423452/161086154-e1ff68b1-fab4-487f-87f2-cb8167a4df61.png">
 <img width="489" alt="Screen Shot 2022-02-04 at 1 46 27 PM" src="https://user-images.githubusercontent.com/10423452/161086159-9a35f792-62c1-4a3b-8c6e-02c88ec0fb98.png">
 <img width="494" alt="Screen Shot 2022-02-04 at 1 46 39 PM" src="https://user-images.githubusercontent.com/10423452/161086164-2a0778f7-8eb5-442d-a03b-8a5978b19dcc.png">
+
+
+## 02-11-22
+
+**Changes**
+  
+  - Implemented a multi-select, autocomplete dropdown React component for the FAQ subject associations and FAQ collections using React-Select library. Translations have been implemented.
+  - Fixed FOUC (Flash of Unstyled Content) for Multi-select dropdown.
+  - API custom endpoints for Guide tabs, sections, and pluslets. The endpoints deal with the nested entities, i.e. tabs are available via a guide call, and sections are available via a tab call.
+  - Updated database to move the section_id, pcolumn, and prow from the pluslet_section to pluslet. This was necessary for the relationships to work with Doctrine.
+  
+
+**Going Forward**
+  - Record React Component for the A-Z list and user generated entries.
+  - Custom tokens flyout panel. Tokens are drag/drop enabled to work with CKEditor instances.
+  - Database refactor for the Title and Location table relationships.
+  - Guide builder UI. Tab interactions such as add, edit, delete tabs; and creating new section when a tab is created.
+
+**Screenshots**
+<img width="394" alt="Screen Shot 2022-02-11 at 12 29 54 PM" src="https://user-images.githubusercontent.com/10423452/161088919-daa59c9b-4f8d-4b2b-9c9a-2fd10ec4f583.png">
+<img width="433" alt="Screen Shot 2022-02-11 at 12 30 06 PM" src="https://user-images.githubusercontent.com/10423452/161088924-2fa05608-e61b-4683-9d9c-4212361098ce.png">
 
