@@ -18,6 +18,10 @@
   - Implement a multi-select, autocomplete, filtered resutls React component for the FAQ subject associations and FAQ collections using React-Select library.
 <img width="1192" alt="Screen Shot 2022-02-04 at 1 45 11 PM" src="https://user-images.githubusercontent.com/10423452/161086090-3c02da10-5c56-405c-97e3-ea62f3349a38.png">
 
+## Screenshots
+
+***
+
 <img width="1180" alt="Screen Shot 2022-02-04 at 1 45 19 PM" src="https://user-images.githubusercontent.com/10423452/161086148-950e1917-6bf6-4482-b74a-5dd2eecf33c2.png">
 <img width="660" alt="Screen Shot 2022-02-04 at 1 46 04 PM" src="https://user-images.githubusercontent.com/10423452/161086153-c86d27e8-4a43-4c7f-8e84-de16dd7337cf.png">
 <img width="492" alt="Screen Shot 2022-02-04 at 1 46 18 PM" src="https://user-images.githubusercontent.com/10423452/161086154-e1ff68b1-fab4-487f-87f2-cb8167a4df61.png">
