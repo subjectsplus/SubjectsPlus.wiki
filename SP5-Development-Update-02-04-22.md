@@ -1,5 +1,3 @@
-# SP5 Development Update 02-04-22
-
 ## Changes
   
   - The "Load More" Record results are not infinite scroll, instead more results are loaded via an onclick.
