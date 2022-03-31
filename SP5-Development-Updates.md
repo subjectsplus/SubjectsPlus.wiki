@@ -50,3 +50,31 @@
 <img width="394" alt="Screen Shot 2022-02-11 at 12 29 54 PM" src="https://user-images.githubusercontent.com/10423452/161088919-daa59c9b-4f8d-4b2b-9c9a-2fd10ec4f583.png">
 <img width="433" alt="Screen Shot 2022-02-11 at 12 30 06 PM" src="https://user-images.githubusercontent.com/10423452/161088924-2fa05608-e61b-4683-9d9c-4212361098ce.png">
 
+## 02-18-22
+
+**Changes**
+
+  - Record Component created that displays Databases by Letter.
+  - Custom tokens flyout panel. Tokens are drag/drop enabled to work with CKEditor instances.
+  - Database refactor for the Title and Location table relationships.
+  - Guide builder UI. Tab interactions such as add and edit; as well as initial Section creation.
+  - Modal dialog including a form for editing tabs.
+
+**Going Forward**
+
+  - Display FAQs with a search filter (mockup) and table of results.
+  - Mockup for remaining FAQ components
+  - Tab Drag and Drop interaction
+  - Tab Delete
+  - Record search 
+  - Record filter by A-Z official databases
+
+**Screenshots**
+<img width="393" alt="Screen Shot 2022-02-18 at 1 49 57 PM" src="https://user-images.githubusercontent.com/10423452/161145610-818f1f0c-fbe2-4ee2-8242-23998a1fa8b0.png">
+<img width="1187" alt="Screen Shot 2022-02-18 at 1 50 49 PM" src="https://user-images.githubusercontent.com/10423452/161145614-c2c30e00-8a7f-4da2-97f9-7ca9d5ee3ec7.png">
+<img width="538" alt="Screen Shot 2022-02-18 at 1 50 57 PM" src="https://user-images.githubusercontent.com/10423452/161145616-586e0e7c-b6e2-4fb9-bdcb-228f088e9952.png">
+<img width="1182" alt="Screen Shot 2022-02-18 at 1 51 22 PM" src="https://user-images.githubusercontent.com/10423452/161145617-af18fca5-09d9-4a68-8215-f3156330d2e4.png">
+<img width="419" alt="Screen Shot 2022-02-18 at 1 51 34 PM" src="https://user-images.githubusercontent.com/10423452/161145618-f5210773-de24-49f2-a237-efec735d828a.png">
+<img width="1219" alt="Screen Shot 2022-02-18 at 1 51 43 PM" src="https://user-images.githubusercontent.com/10423452/161145619-8179f641-27d5-491e-acd5-2cf4528f2866.png">
+<img width="1200" alt="Screen Shot 2022-02-18 at 1 54 07 PM" src="https://user-images.githubusercontent.com/10423452/161145622-dd555844-6971-4ad1-bca1-32ef02d0d880.png">
+
