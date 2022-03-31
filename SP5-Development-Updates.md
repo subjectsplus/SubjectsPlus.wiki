@@ -78,7 +78,7 @@
 <img width="1219" alt="Screen Shot 2022-02-18 at 1 51 43 PM" src="https://user-images.githubusercontent.com/10423452/161145619-8179f641-27d5-491e-acd5-2cf4528f2866.png">
 <img width="1200" alt="Screen Shot 2022-02-18 at 1 54 07 PM" src="https://user-images.githubusercontent.com/10423452/161145622-dd555844-6971-4ad1-bca1-32ef02d0d880.png">
 
-## SP5 02-25-22
+## 02-25-22
 
 **Changes**
 
@@ -119,4 +119,94 @@
 <img width="1430" alt="Screen Shot 2022-03-04 at 12 09 21 PM" src="https://user-images.githubusercontent.com/10423452/161146553-7d1fa068-4e32-4a42-a419-995d1a6ff451.png">
 <img width="1440" alt="Screen Shot 2022-03-04 at 12 30 53 PM" src="https://user-images.githubusercontent.com/10423452/161146554-131780ca-c3e2-4a9d-b7a8-df3d33305573.png">
 <img width="1351" alt="Screen Shot 2022-03-04 at 12 31 06 PM" src="https://user-images.githubusercontent.com/10423452/161146555-79be4465-6417-4f9b-b7ea-f04a09971c33.png">
+
+## 03-11-22
+
+**Changes**
+  - Removed SP4 files from codebase
+  - Removed LegacyBridge from public/index.php
+  - Sections in existing guides are loaded
+  - Refactor React components to use Functions rather than classes in order to take advantage of React Hooks
+  - Description icon tooltip
+  - Form hints tooltip
+  - Minor style updates
+
+**Going Forward**
+  - Symfony caching
+  - Continue with interaction between Sections and Pluslets
+    + Add Section
+    + Reorder Pluslets
+  - React Query library for caching, fetching data from API
+  - Styling for remaining FAQ screens
+  - Styling for Guide Index and Tabs
+
+**Screenshots**
+
+<img width="1179" alt="Screen Shot 2022-03-11 at 4 00 26 PM" src="https://user-images.githubusercontent.com/10423452/161146796-bc7a05c3-77b2-4c2d-9c79-d0262ce377c2.png">
+<img width="1176" alt="Screen Shot 2022-03-11 at 4 00 44 PM" src="https://user-images.githubusercontent.com/10423452/161146801-c2516f96-70eb-4788-a5cc-b071a4c56043.png">
+
+## 03-18-22
+
+**Changes**
+  - React Query library for caching, fetching data from API
+    + Using React Query for Pluslets, Sections, and Tabs.
+    + Created custom React Hooks for CRUD functions for the Guide components.
+    + The addition of "Optimistic Results" in fetching data so that users can immediately work with the results rather than wait for the result to load. 
+  - New Section is automatically created upon creation of New Tab.
+  - Reorganized code structure to separate API functions from React components.
+  - Styling for remaining FAQ screens
+  - Added Manage FAQ Collections mockup
+  - Minor style updates 
+
+**Going Forward**
+  - Styling for Guide Index and Tabs
+  - Styling for Records
+  - Continue with interaction between Sections and Pluslets
+    + Section CRUD logic
+    + Pluslets CRUD logic
+  - Rendering of Section Columns
+  - Rendering of Pluslets
+  - Doctrine Cache
+  - Symfony Cache
+
+**Screenshots**
+
+<img width="1195" alt="Screen Shot 2022-03-18 at 2 32 36 PM" src="https://user-images.githubusercontent.com/10423452/161146962-bcdb52be-204a-4069-8c8e-0b922febf442.png">
+<img width="1176" alt="Screen Shot 2022-03-18 at 2 32 55 PM" src="https://user-images.githubusercontent.com/10423452/161146963-e8d24cb0-8556-4e68-abcb-7791eb9de8b3.png">
+
+## 03-25-22
+
+**Changes**
+- Guide Metadata detail page
+- Guide Metadata form page
+- Dark mode switch moved to User dropdown menu
+- Refactoring of CSS includes
+- Guide Builder lazy loading of Tab content
+- Section CRUD Logic  
+  + Add new Section to Tab
+  + Delete Section and cascading pluslets
+  + Reorder of Section with Drag and Drop
+- Section Columns are now rendering layout with Pluslets
+- Completed refactoring in Guide Builder of Component Classes into Functional Components
+
+
+**Going Forward**
+  - Styling for Guide Index and Tabs
+  - Styling for Records
+  - Rendering of Pluslets
+  - Pluslets CRUD logic
+  - Implementation of React Error Boundaries to isolate component errors from the rest of the application
+  - Doctrine Cache
+  - Symfony Cache
+
+**Screenshots**
+
+<img width="1367" alt="Screen Shot 2022-03-25 at 2 53 20 PM" src="https://user-images.githubusercontent.com/10423452/161147112-eb85c719-e15e-472f-8267-f2f230fe4cf8.png">
+<img width="1375" alt="Screen Shot 2022-03-25 at 2 53 58 PM" src="https://user-images.githubusercontent.com/10423452/161147113-55f3a1fb-ddda-4172-8b7e-556bc16d4f95.png">
+
+<img width="1373" alt="Screen Shot 2022-03-25 at 2 54 06 PM" src="https://user-images.githubusercontent.com/10423452/161147115-2afa3561-6c09-48b9-837d-979861e48152.png">
+
+<img width="1457" alt="Screen Shot 2022-03-25 at 2 52 42 PM" src="https://user-images.githubusercontent.com/10423452/161147104-b28b072f-65ae-40cc-90ce-6c55aa103c6e.png">
+<img width="1408" alt="Screen Shot 2022-03-25 at 2 53 01 PM" src="https://user-images.githubusercontent.com/10423452/161147108-92c60a5c-6b15-466e-92f4-6c712c23b24a.png">
+<img width="1354" alt="Screen Shot 2022-03-25 at 2 53 11 PM" src="https://user-images.githubusercontent.com/10423452/161147109-7ea273a0-613f-41a9-9792-08adda60afc1.png">
 
