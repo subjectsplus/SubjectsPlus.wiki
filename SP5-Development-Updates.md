@@ -78,3 +78,45 @@
 <img width="1219" alt="Screen Shot 2022-02-18 at 1 51 43 PM" src="https://user-images.githubusercontent.com/10423452/161145619-8179f641-27d5-491e-acd5-2cf4528f2866.png">
 <img width="1200" alt="Screen Shot 2022-02-18 at 1 54 07 PM" src="https://user-images.githubusercontent.com/10423452/161145622-dd555844-6971-4ad1-bca1-32ef02d0d880.png">
 
+## SP5 02-25-22
+
+**Changes**
+
+  - Tab Delete
+  - At A Glance Mockup
+  - Active flag toggle message for FAQ
+
+**Going Forward**
+
+  - Display FAQs with a search filter (mockup) and table of results.
+  - Mockup for remaining FAQ components
+  - Tab Drag and Drop interaction
+  - Record search 
+  - Record filter by A-Z official databases
+
+**Screenshots**
+<img width="1169" alt="Screen Shot 2022-02-25 at 2 03 22 PM" src="https://user-images.githubusercontent.com/10423452/161146311-d0208a3b-b85f-4621-a3ae-12dfb1b2aa2d.png">
+<img width="1180" alt="Screen Shot 2022-02-25 at 2 04 13 PM" src="https://user-images.githubusercontent.com/10423452/161146316-a71c301f-3535-4adc-bbce-620f6fea0e23.png">
+
+## 03-04-22
+
+**Changes**
+  - Display FAQs with a search filter (mockup) and table of results.
+  - Tab Drag and Drop interaction
+  - FAQ refactor of the database relationships
+  - FAQ api returns faqs by subjects and collections
+
+**Going Forward**
+  - Record search 
+  - Record filter by A-Z official databases
+  - Begin work on Guide Sections
+  - Styling for remaining FAQ screens
+  - Styling for Guide Index and Tabs
+
+**Screenshots**
+
+<img width="1362" alt="Screen Shot 2022-03-04 at 12 04 42 PM" src="https://user-images.githubusercontent.com/10423452/161146550-18ecc3a5-1f29-4e93-901b-0694adc875f0.png">
+<img width="1430" alt="Screen Shot 2022-03-04 at 12 09 21 PM" src="https://user-images.githubusercontent.com/10423452/161146553-7d1fa068-4e32-4a42-a419-995d1a6ff451.png">
+<img width="1440" alt="Screen Shot 2022-03-04 at 12 30 53 PM" src="https://user-images.githubusercontent.com/10423452/161146554-131780ca-c3e2-4a9d-b7a8-df3d33305573.png">
+<img width="1351" alt="Screen Shot 2022-03-04 at 12 31 06 PM" src="https://user-images.githubusercontent.com/10423452/161146555-79be4465-6417-4f9b-b7ea-f04a09971c33.png">
+
