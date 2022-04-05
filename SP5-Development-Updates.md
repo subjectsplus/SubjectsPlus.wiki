@@ -210,3 +210,28 @@
 <img width="1408" alt="Screen Shot 2022-03-25 at 2 53 01 PM" src="https://user-images.githubusercontent.com/10423452/161147108-92c60a5c-6b15-466e-92f4-6c712c23b24a.png">
 <img width="1354" alt="Screen Shot 2022-03-25 at 2 53 11 PM" src="https://user-images.githubusercontent.com/10423452/161147109-7ea273a0-613f-41a9-9792-08adda60afc1.png">
 
+
+## 04-04-22
+
+**Changes**
+  - Added ability to move pluslets between same columns.
+  - Added ability to move pluslets between sections.
+  - Refactored Symfony config files to separate dev from prod.
+  - Deleted all SP4 files from the SP5 codebase.
+  - Refactored login route to be /control/login to mimic SP4
+  - Implemented APCU cache into Azure environment
+  - Added OrderBy to FAQ Subjects and FAQ Collections result lists.
+  - Added default keys to .env.default for Azure Mysql and Trusted Proxies.
+  - Implementation of React Error Boundaries to isolate component errors from the rest of the application.
+  - Translations for No Options message in React Select.
+  - Annotations for POST, PUT, and Delete operations for Pluslet Entity.
+  - API Search filtering for Pluslets row and column.
+  - Styling for Guide Index and Guide Builder
+
+**Going Forward**
+  - Continue Styling Guide Builder
+  - Record styling
+  - Reordering of Pluslets across Sections
+  - Pluslet creation and deletion
+  - UUID for Sections and other necessary entities
+  - Record search
