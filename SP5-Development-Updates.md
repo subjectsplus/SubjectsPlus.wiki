@@ -235,3 +235,11 @@
   - Pluslet creation and deletion
   - UUID for Sections and other necessary entities
   - Record search
+
+**Screenshots**
+
+<img width="1159" alt="Screen Shot 2022-04-05 at 12 24 43 PM" src="https://user-images.githubusercontent.com/10423452/161801491-66990392-76ab-4c7b-9829-291e06c0f1b0.png">
+<img width="1166" alt="Screen Shot 2022-04-05 at 12 24 58 PM" src="https://user-images.githubusercontent.com/10423452/161801494-f2ce111e-f289-40dd-b462-59397b91c415.png">
+<img width="1153" alt="Screen Shot 2022-04-05 at 12 26 31 PM" src="https://user-images.githubusercontent.com/10423452/161801496-9916df4d-5815-4432-84dd-99405a082c10.png">
+<img width="1157" alt="Screen Shot 2022-04-05 at 12 26 46 PM" src="https://user-images.githubusercontent.com/10423452/161801497-70c8282a-0cc2-4a87-99a2-9c37587c0dba.png">
+
