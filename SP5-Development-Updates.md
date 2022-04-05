@@ -1,178 +1,36 @@
-## 02-04-22
+## 04-04-22
 
 **Changes**
-  
-  - The "Load More" Record results are not infinite scroll, instead more results are loaded via an onclick.
-  - Refactored the React directory structure so that best practices are followed.
-  - - The model followed is similar to:
-    + https://engineering.udacity.com/react-folder-structure-for-enterprise-level-applications-f8384eff162b
-  - Added new endpoints to the API for guides, tabs, sections, and pluslets
-  - Began work on Dark and Light mode admin styles.
-    + The user preference is stored in LocalStorage
-  - The Styles directory structure has been refactored into a backend/frontend model
-  - Updated Twig templates and Styles for FAQs, Login, and Dashboard
-  
+  - Added ability to move pluslets between same columns.
+  - Added ability to move pluslets between sections.
+  - Refactored Symfony config files to separate dev from prod.
+  - Deleted all SP4 files from the SP5 codebase.
+  - Refactored login route to be /control/login to mimic SP4
+  - Implemented APCU cache into Azure environment
+  - Added OrderBy to FAQ Subjects and FAQ Collections result lists.
+  - Added default keys to .env.default for Azure Mysql and Trusted Proxies.
+  - Implementation of React Error Boundaries to isolate component errors from the rest of the application.
+  - Translations for No Options message in React Select.
+  - Annotations for POST, PUT, and Delete operations for Pluslet Entity.
+  - API Search filtering for Pluslets row and column.
+  - Styling for Guide Index and Guide Builder
 
 **Going Forward**
-  - Begin work on Guides interface incorporating both the API and React components.
-  - Guide Tabs will be a React component that are editable and able to be reordered via drag and drop.
-    + This requires refactoring Symfony form approach to work with React components to display the form fields.
-  - Implement a multi-select, autocomplete, filtered resutls React component for the FAQ subject associations and FAQ collections using React-Select library.
+  - Continue Styling Guide Builder
+  - Record styling
+  - Reordering of Pluslets across Sections
+  - Pluslet creation and deletion
+  - UUID for Sections and other necessary entities
+  - Record search
 
 **Screenshots**
 
-<img width="1192" alt="Screen Shot 2022-02-04 at 1 45 11 PM" src="https://user-images.githubusercontent.com/10423452/161086090-3c02da10-5c56-405c-97e3-ea62f3349a38.png">
+<img width="1159" alt="Screen Shot 2022-04-05 at 12 24 43 PM" src="https://user-images.githubusercontent.com/10423452/161801491-66990392-76ab-4c7b-9829-291e06c0f1b0.png">
+<img width="1166" alt="Screen Shot 2022-04-05 at 12 24 58 PM" src="https://user-images.githubusercontent.com/10423452/161801494-f2ce111e-f289-40dd-b462-59397b91c415.png">
+<img width="1153" alt="Screen Shot 2022-04-05 at 12 26 31 PM" src="https://user-images.githubusercontent.com/10423452/161801496-9916df4d-5815-4432-84dd-99405a082c10.png">
+<img width="1157" alt="Screen Shot 2022-04-05 at 12 26 46 PM" src="https://user-images.githubusercontent.com/10423452/161801497-70c8282a-0cc2-4a87-99a2-9c37587c0dba.png">
+<img width="1186" alt="Screen Shot 2022-04-05 at 12 33 09 PM" src="https://user-images.githubusercontent.com/10423452/161802675-61ac7137-d278-48bd-a212-9fcdd7f54445.png">
 
-<img width="1180" alt="Screen Shot 2022-02-04 at 1 45 19 PM" src="https://user-images.githubusercontent.com/10423452/161086148-950e1917-6bf6-4482-b74a-5dd2eecf33c2.png">
-<img width="660" alt="Screen Shot 2022-02-04 at 1 46 04 PM" src="https://user-images.githubusercontent.com/10423452/161086153-c86d27e8-4a43-4c7f-8e84-de16dd7337cf.png">
-<img width="492" alt="Screen Shot 2022-02-04 at 1 46 18 PM" src="https://user-images.githubusercontent.com/10423452/161086154-e1ff68b1-fab4-487f-87f2-cb8167a4df61.png">
-<img width="489" alt="Screen Shot 2022-02-04 at 1 46 27 PM" src="https://user-images.githubusercontent.com/10423452/161086159-9a35f792-62c1-4a3b-8c6e-02c88ec0fb98.png">
-<img width="494" alt="Screen Shot 2022-02-04 at 1 46 39 PM" src="https://user-images.githubusercontent.com/10423452/161086164-2a0778f7-8eb5-442d-a03b-8a5978b19dcc.png">
-
-
-## 02-11-22
-
-**Changes**
-  
-  - Implemented a multi-select, autocomplete dropdown React component for the FAQ subject associations and FAQ collections using React-Select library. Translations have been implemented.
-  - Fixed FOUC (Flash of Unstyled Content) for Multi-select dropdown.
-  - API custom endpoints for Guide tabs, sections, and pluslets. The endpoints deal with the nested entities, i.e. tabs are available via a guide call, and sections are available via a tab call.
-  - Updated database to move the section_id, pcolumn, and prow from the pluslet_section to pluslet. This was necessary for the relationships to work with Doctrine.
-  
-
-**Going Forward**
-  - Record React Component for the A-Z list and user generated entries.
-  - Custom tokens flyout panel. Tokens are drag/drop enabled to work with CKEditor instances.
-  - Database refactor for the Title and Location table relationships.
-  - Guide builder UI. Tab interactions such as add, edit, delete tabs; and creating new section when a tab is created.
-
-**Screenshots**
-<img width="394" alt="Screen Shot 2022-02-11 at 12 29 54 PM" src="https://user-images.githubusercontent.com/10423452/161088919-daa59c9b-4f8d-4b2b-9c9a-2fd10ec4f583.png">
-<img width="433" alt="Screen Shot 2022-02-11 at 12 30 06 PM" src="https://user-images.githubusercontent.com/10423452/161088924-2fa05608-e61b-4683-9d9c-4212361098ce.png">
-
-## 02-18-22
-
-**Changes**
-
-  - Record Component created that displays Databases by Letter.
-  - Custom tokens flyout panel. Tokens are drag/drop enabled to work with CKEditor instances.
-  - Database refactor for the Title and Location table relationships.
-  - Guide builder UI. Tab interactions such as add and edit; as well as initial Section creation.
-  - Modal dialog including a form for editing tabs.
-
-**Going Forward**
-
-  - Display FAQs with a search filter (mockup) and table of results.
-  - Mockup for remaining FAQ components
-  - Tab Drag and Drop interaction
-  - Tab Delete
-  - Record search 
-  - Record filter by A-Z official databases
-
-**Screenshots**
-<img width="393" alt="Screen Shot 2022-02-18 at 1 49 57 PM" src="https://user-images.githubusercontent.com/10423452/161145610-818f1f0c-fbe2-4ee2-8242-23998a1fa8b0.png">
-<img width="1187" alt="Screen Shot 2022-02-18 at 1 50 49 PM" src="https://user-images.githubusercontent.com/10423452/161145614-c2c30e00-8a7f-4da2-97f9-7ca9d5ee3ec7.png">
-<img width="538" alt="Screen Shot 2022-02-18 at 1 50 57 PM" src="https://user-images.githubusercontent.com/10423452/161145616-586e0e7c-b6e2-4fb9-bdcb-228f088e9952.png">
-<img width="1182" alt="Screen Shot 2022-02-18 at 1 51 22 PM" src="https://user-images.githubusercontent.com/10423452/161145617-af18fca5-09d9-4a68-8215-f3156330d2e4.png">
-<img width="419" alt="Screen Shot 2022-02-18 at 1 51 34 PM" src="https://user-images.githubusercontent.com/10423452/161145618-f5210773-de24-49f2-a237-efec735d828a.png">
-<img width="1219" alt="Screen Shot 2022-02-18 at 1 51 43 PM" src="https://user-images.githubusercontent.com/10423452/161145619-8179f641-27d5-491e-acd5-2cf4528f2866.png">
-<img width="1200" alt="Screen Shot 2022-02-18 at 1 54 07 PM" src="https://user-images.githubusercontent.com/10423452/161145622-dd555844-6971-4ad1-bca1-32ef02d0d880.png">
-
-## 02-25-22
-
-**Changes**
-
-  - Tab Delete
-  - At A Glance Mockup
-  - Active flag toggle message for FAQ
-
-**Going Forward**
-
-  - Display FAQs with a search filter (mockup) and table of results.
-  - Mockup for remaining FAQ components
-  - Tab Drag and Drop interaction
-  - Record search 
-  - Record filter by A-Z official databases
-
-**Screenshots**
-<img width="1169" alt="Screen Shot 2022-02-25 at 2 03 22 PM" src="https://user-images.githubusercontent.com/10423452/161146311-d0208a3b-b85f-4621-a3ae-12dfb1b2aa2d.png">
-<img width="1180" alt="Screen Shot 2022-02-25 at 2 04 13 PM" src="https://user-images.githubusercontent.com/10423452/161146316-a71c301f-3535-4adc-bbce-620f6fea0e23.png">
-
-## 03-04-22
-
-**Changes**
-  - Display FAQs with a search filter (mockup) and table of results.
-  - Tab Drag and Drop interaction
-  - FAQ refactor of the database relationships
-  - FAQ api returns faqs by subjects and collections
-
-**Going Forward**
-  - Record search 
-  - Record filter by A-Z official databases
-  - Begin work on Guide Sections
-  - Styling for remaining FAQ screens
-  - Styling for Guide Index and Tabs
-
-**Screenshots**
-
-<img width="1362" alt="Screen Shot 2022-03-04 at 12 04 42 PM" src="https://user-images.githubusercontent.com/10423452/161146550-18ecc3a5-1f29-4e93-901b-0694adc875f0.png">
-<img width="1430" alt="Screen Shot 2022-03-04 at 12 09 21 PM" src="https://user-images.githubusercontent.com/10423452/161146553-7d1fa068-4e32-4a42-a419-995d1a6ff451.png">
-<img width="1440" alt="Screen Shot 2022-03-04 at 12 30 53 PM" src="https://user-images.githubusercontent.com/10423452/161146554-131780ca-c3e2-4a9d-b7a8-df3d33305573.png">
-<img width="1351" alt="Screen Shot 2022-03-04 at 12 31 06 PM" src="https://user-images.githubusercontent.com/10423452/161146555-79be4465-6417-4f9b-b7ea-f04a09971c33.png">
-
-## 03-11-22
-
-**Changes**
-  - Removed SP4 files from codebase
-  - Removed LegacyBridge from public/index.php
-  - Sections in existing guides are loaded
-  - Refactor React components to use Functions rather than classes in order to take advantage of React Hooks
-  - Description icon tooltip
-  - Form hints tooltip
-  - Minor style updates
-
-**Going Forward**
-  - Symfony caching
-  - Continue with interaction between Sections and Pluslets
-    + Add Section
-    + Reorder Pluslets
-  - React Query library for caching, fetching data from API
-  - Styling for remaining FAQ screens
-  - Styling for Guide Index and Tabs
-
-**Screenshots**
-
-<img width="1179" alt="Screen Shot 2022-03-11 at 4 00 26 PM" src="https://user-images.githubusercontent.com/10423452/161146796-bc7a05c3-77b2-4c2d-9c79-d0262ce377c2.png">
-<img width="1176" alt="Screen Shot 2022-03-11 at 4 00 44 PM" src="https://user-images.githubusercontent.com/10423452/161146801-c2516f96-70eb-4788-a5cc-b071a4c56043.png">
-
-## 03-18-22
-
-**Changes**
-  - React Query library for caching, fetching data from API
-    + Using React Query for Pluslets, Sections, and Tabs.
-    + Created custom React Hooks for CRUD functions for the Guide components.
-    + The addition of "Optimistic Results" in fetching data so that users can immediately work with the results rather than wait for the result to load. 
-  - New Section is automatically created upon creation of New Tab.
-  - Reorganized code structure to separate API functions from React components.
-  - Styling for remaining FAQ screens
-  - Added Manage FAQ Collections mockup
-  - Minor style updates 
-
-**Going Forward**
-  - Styling for Guide Index and Tabs
-  - Styling for Records
-  - Continue with interaction between Sections and Pluslets
-    + Section CRUD logic
-    + Pluslets CRUD logic
-  - Rendering of Section Columns
-  - Rendering of Pluslets
-  - Doctrine Cache
-  - Symfony Cache
-
-**Screenshots**
-
-<img width="1195" alt="Screen Shot 2022-03-18 at 2 32 36 PM" src="https://user-images.githubusercontent.com/10423452/161146962-bcdb52be-204a-4069-8c8e-0b922febf442.png">
-<img width="1176" alt="Screen Shot 2022-03-18 at 2 32 55 PM" src="https://user-images.githubusercontent.com/10423452/161146963-e8d24cb0-8556-4e68-abcb-7791eb9de8b3.png">
 
 ## 03-25-22
 
@@ -210,37 +68,180 @@
 <img width="1408" alt="Screen Shot 2022-03-25 at 2 53 01 PM" src="https://user-images.githubusercontent.com/10423452/161147108-92c60a5c-6b15-466e-92f4-6c712c23b24a.png">
 <img width="1354" alt="Screen Shot 2022-03-25 at 2 53 11 PM" src="https://user-images.githubusercontent.com/10423452/161147109-7ea273a0-613f-41a9-9792-08adda60afc1.png">
 
-
-## 04-04-22
+## 03-18-22
 
 **Changes**
-  - Added ability to move pluslets between same columns.
-  - Added ability to move pluslets between sections.
-  - Refactored Symfony config files to separate dev from prod.
-  - Deleted all SP4 files from the SP5 codebase.
-  - Refactored login route to be /control/login to mimic SP4
-  - Implemented APCU cache into Azure environment
-  - Added OrderBy to FAQ Subjects and FAQ Collections result lists.
-  - Added default keys to .env.default for Azure Mysql and Trusted Proxies.
-  - Implementation of React Error Boundaries to isolate component errors from the rest of the application.
-  - Translations for No Options message in React Select.
-  - Annotations for POST, PUT, and Delete operations for Pluslet Entity.
-  - API Search filtering for Pluslets row and column.
-  - Styling for Guide Index and Guide Builder
+  - React Query library for caching, fetching data from API
+    + Using React Query for Pluslets, Sections, and Tabs.
+    + Created custom React Hooks for CRUD functions for the Guide components.
+    + The addition of "Optimistic Results" in fetching data so that users can immediately work with the results rather than wait for the result to load. 
+  - New Section is automatically created upon creation of New Tab.
+  - Reorganized code structure to separate API functions from React components.
+  - Styling for remaining FAQ screens
+  - Added Manage FAQ Collections mockup
+  - Minor style updates 
 
 **Going Forward**
-  - Continue Styling Guide Builder
-  - Record styling
-  - Reordering of Pluslets across Sections
-  - Pluslet creation and deletion
-  - UUID for Sections and other necessary entities
-  - Record search
+  - Styling for Guide Index and Tabs
+  - Styling for Records
+  - Continue with interaction between Sections and Pluslets
+    + Section CRUD logic
+    + Pluslets CRUD logic
+  - Rendering of Section Columns
+  - Rendering of Pluslets
+  - Doctrine Cache
+  - Symfony Cache
 
 **Screenshots**
 
-<img width="1159" alt="Screen Shot 2022-04-05 at 12 24 43 PM" src="https://user-images.githubusercontent.com/10423452/161801491-66990392-76ab-4c7b-9829-291e06c0f1b0.png">
-<img width="1166" alt="Screen Shot 2022-04-05 at 12 24 58 PM" src="https://user-images.githubusercontent.com/10423452/161801494-f2ce111e-f289-40dd-b462-59397b91c415.png">
-<img width="1153" alt="Screen Shot 2022-04-05 at 12 26 31 PM" src="https://user-images.githubusercontent.com/10423452/161801496-9916df4d-5815-4432-84dd-99405a082c10.png">
-<img width="1157" alt="Screen Shot 2022-04-05 at 12 26 46 PM" src="https://user-images.githubusercontent.com/10423452/161801497-70c8282a-0cc2-4a87-99a2-9c37587c0dba.png">
-<img width="1186" alt="Screen Shot 2022-04-05 at 12 33 09 PM" src="https://user-images.githubusercontent.com/10423452/161802675-61ac7137-d278-48bd-a212-9fcdd7f54445.png">
+<img width="1195" alt="Screen Shot 2022-03-18 at 2 32 36 PM" src="https://user-images.githubusercontent.com/10423452/161146962-bcdb52be-204a-4069-8c8e-0b922febf442.png">
+<img width="1176" alt="Screen Shot 2022-03-18 at 2 32 55 PM" src="https://user-images.githubusercontent.com/10423452/161146963-e8d24cb0-8556-4e68-abcb-7791eb9de8b3.png">
 
+## 03-11-22
+
+**Changes**
+  - Removed SP4 files from codebase
+  - Removed LegacyBridge from public/index.php
+  - Sections in existing guides are loaded
+  - Refactor React components to use Functions rather than classes in order to take advantage of React Hooks
+  - Description icon tooltip
+  - Form hints tooltip
+  - Minor style updates
+
+**Going Forward**
+  - Symfony caching
+  - Continue with interaction between Sections and Pluslets
+    + Add Section
+    + Reorder Pluslets
+  - React Query library for caching, fetching data from API
+  - Styling for remaining FAQ screens
+  - Styling for Guide Index and Tabs
+
+**Screenshots**
+
+<img width="1179" alt="Screen Shot 2022-03-11 at 4 00 26 PM" src="https://user-images.githubusercontent.com/10423452/161146796-bc7a05c3-77b2-4c2d-9c79-d0262ce377c2.png">
+<img width="1176" alt="Screen Shot 2022-03-11 at 4 00 44 PM" src="https://user-images.githubusercontent.com/10423452/161146801-c2516f96-70eb-4788-a5cc-b071a4c56043.png">
+
+## 03-04-22
+
+**Changes**
+  - Display FAQs with a search filter (mockup) and table of results.
+  - Tab Drag and Drop interaction
+  - FAQ refactor of the database relationships
+  - FAQ api returns faqs by subjects and collections
+
+**Going Forward**
+  - Record search 
+  - Record filter by A-Z official databases
+  - Begin work on Guide Sections
+  - Styling for remaining FAQ screens
+  - Styling for Guide Index and Tabs
+
+**Screenshots**
+
+<img width="1362" alt="Screen Shot 2022-03-04 at 12 04 42 PM" src="https://user-images.githubusercontent.com/10423452/161146550-18ecc3a5-1f29-4e93-901b-0694adc875f0.png">
+<img width="1430" alt="Screen Shot 2022-03-04 at 12 09 21 PM" src="https://user-images.githubusercontent.com/10423452/161146553-7d1fa068-4e32-4a42-a419-995d1a6ff451.png">
+<img width="1440" alt="Screen Shot 2022-03-04 at 12 30 53 PM" src="https://user-images.githubusercontent.com/10423452/161146554-131780ca-c3e2-4a9d-b7a8-df3d33305573.png">
+<img width="1351" alt="Screen Shot 2022-03-04 at 12 31 06 PM" src="https://user-images.githubusercontent.com/10423452/161146555-79be4465-6417-4f9b-b7ea-f04a09971c33.png">
+
+
+## 02-25-22
+
+**Changes**
+
+  - Tab Delete
+  - At A Glance Mockup
+  - Active flag toggle message for FAQ
+
+**Going Forward**
+
+  - Display FAQs with a search filter (mockup) and table of results.
+  - Mockup for remaining FAQ components
+  - Tab Drag and Drop interaction
+  - Record search 
+  - Record filter by A-Z official databases
+
+**Screenshots**
+<img width="1169" alt="Screen Shot 2022-02-25 at 2 03 22 PM" src="https://user-images.githubusercontent.com/10423452/161146311-d0208a3b-b85f-4621-a3ae-12dfb1b2aa2d.png">
+<img width="1180" alt="Screen Shot 2022-02-25 at 2 04 13 PM" src="https://user-images.githubusercontent.com/10423452/161146316-a71c301f-3535-4adc-bbce-620f6fea0e23.png">
+
+## 02-18-22
+
+**Changes**
+
+  - Record Component created that displays Databases by Letter.
+  - Custom tokens flyout panel. Tokens are drag/drop enabled to work with CKEditor instances.
+  - Database refactor for the Title and Location table relationships.
+  - Guide builder UI. Tab interactions such as add and edit; as well as initial Section creation.
+  - Modal dialog including a form for editing tabs.
+
+**Going Forward**
+
+  - Display FAQs with a search filter (mockup) and table of results.
+  - Mockup for remaining FAQ components
+  - Tab Drag and Drop interaction
+  - Tab Delete
+  - Record search 
+  - Record filter by A-Z official databases
+
+**Screenshots**
+<img width="393" alt="Screen Shot 2022-02-18 at 1 49 57 PM" src="https://user-images.githubusercontent.com/10423452/161145610-818f1f0c-fbe2-4ee2-8242-23998a1fa8b0.png">
+<img width="1187" alt="Screen Shot 2022-02-18 at 1 50 49 PM" src="https://user-images.githubusercontent.com/10423452/161145614-c2c30e00-8a7f-4da2-97f9-7ca9d5ee3ec7.png">
+<img width="538" alt="Screen Shot 2022-02-18 at 1 50 57 PM" src="https://user-images.githubusercontent.com/10423452/161145616-586e0e7c-b6e2-4fb9-bdcb-228f088e9952.png">
+<img width="1182" alt="Screen Shot 2022-02-18 at 1 51 22 PM" src="https://user-images.githubusercontent.com/10423452/161145617-af18fca5-09d9-4a68-8215-f3156330d2e4.png">
+<img width="419" alt="Screen Shot 2022-02-18 at 1 51 34 PM" src="https://user-images.githubusercontent.com/10423452/161145618-f5210773-de24-49f2-a237-efec735d828a.png">
+<img width="1219" alt="Screen Shot 2022-02-18 at 1 51 43 PM" src="https://user-images.githubusercontent.com/10423452/161145619-8179f641-27d5-491e-acd5-2cf4528f2866.png">
+<img width="1200" alt="Screen Shot 2022-02-18 at 1 54 07 PM" src="https://user-images.githubusercontent.com/10423452/161145622-dd555844-6971-4ad1-bca1-32ef02d0d880.png">
+
+
+
+## 02-11-22
+
+**Changes**
+  
+  - Implemented a multi-select, autocomplete dropdown React component for the FAQ subject associations and FAQ collections using React-Select library. Translations have been implemented.
+  - Fixed FOUC (Flash of Unstyled Content) for Multi-select dropdown.
+  - API custom endpoints for Guide tabs, sections, and pluslets. The endpoints deal with the nested entities, i.e. tabs are available via a guide call, and sections are available via a tab call.
+  - Updated database to move the section_id, pcolumn, and prow from the pluslet_section to pluslet. This was necessary for the relationships to work with Doctrine.
+  
+
+**Going Forward**
+  - Record React Component for the A-Z list and user generated entries.
+  - Custom tokens flyout panel. Tokens are drag/drop enabled to work with CKEditor instances.
+  - Database refactor for the Title and Location table relationships.
+  - Guide builder UI. Tab interactions such as add, edit, delete tabs; and creating new section when a tab is created.
+
+**Screenshots**
+<img width="394" alt="Screen Shot 2022-02-11 at 12 29 54 PM" src="https://user-images.githubusercontent.com/10423452/161088919-daa59c9b-4f8d-4b2b-9c9a-2fd10ec4f583.png">
+<img width="433" alt="Screen Shot 2022-02-11 at 12 30 06 PM" src="https://user-images.githubusercontent.com/10423452/161088924-2fa05608-e61b-4683-9d9c-4212361098ce.png">
+
+## 02-04-22
+
+**Changes**
+  
+  - The "Load More" Record results are not infinite scroll, instead more results are loaded via an onclick.
+  - Refactored the React directory structure so that best practices are followed.
+  - - The model followed is similar to:
+    + https://engineering.udacity.com/react-folder-structure-for-enterprise-level-applications-f8384eff162b
+  - Added new endpoints to the API for guides, tabs, sections, and pluslets
+  - Began work on Dark and Light mode admin styles.
+    + The user preference is stored in LocalStorage
+  - The Styles directory structure has been refactored into a backend/frontend model
+  - Updated Twig templates and Styles for FAQs, Login, and Dashboard
+  
+
+**Going Forward**
+  - Begin work on Guides interface incorporating both the API and React components.
+  - Guide Tabs will be a React component that are editable and able to be reordered via drag and drop.
+    + This requires refactoring Symfony form approach to work with React components to display the form fields.
+  - Implement a multi-select, autocomplete, filtered resutls React component for the FAQ subject associations and FAQ collections using React-Select library.
+
+**Screenshots**
+
+<img width="1192" alt="Screen Shot 2022-02-04 at 1 45 11 PM" src="https://user-images.githubusercontent.com/10423452/161086090-3c02da10-5c56-405c-97e3-ea62f3349a38.png">
+
+<img width="1180" alt="Screen Shot 2022-02-04 at 1 45 19 PM" src="https://user-images.githubusercontent.com/10423452/161086148-950e1917-6bf6-4482-b74a-5dd2eecf33c2.png">
+<img width="660" alt="Screen Shot 2022-02-04 at 1 46 04 PM" src="https://user-images.githubusercontent.com/10423452/161086153-c86d27e8-4a43-4c7f-8e84-de16dd7337cf.png">
+<img width="492" alt="Screen Shot 2022-02-04 at 1 46 18 PM" src="https://user-images.githubusercontent.com/10423452/161086154-e1ff68b1-fab4-487f-87f2-cb8167a4df61.png">
+<img width="489" alt="Screen Shot 2022-02-04 at 1 46 27 PM" src="https://user-images.githubusercontent.com/10423452/161086159-9a35f792-62c1-4a3b-8c6e-02c88ec0fb98.png">
+<img width="494" alt="Screen Shot 2022-02-04 at 1 46 39 PM" src="https://user-images.githubusercontent.com/10423452/161086164-2a0778f7-8eb5-442d-a03b-8a5978b19dcc.png">
