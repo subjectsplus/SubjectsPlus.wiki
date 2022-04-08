@@ -1,3 +1,29 @@
+## 04-08-22
+
+**Changes**
+  - Put API behind Auth
+  - Ordered Guide index by alpha and display only active
+  - Fix undefined prow error when dragging pluslets
+  - Added UUID for Sections so that a unique id is generated upon creating a new section in the interface.
+  - Customized CKEditor menu toolbar and added custom labels to make Insert Record and Insert My Media clear
+  - Refactored javascript files to use Pascal case.
+
+
+**Going Forward**
+  - UI optimization
+  - Section options menu
+  - Pluslet options menu
+  - Pluslet creation and deletion
+  - UUID for Pluslets
+  - UUID for Tabs
+  - Record search
+
+**Screenshots**
+
+<img width="717" alt="Screen Shot 2022-04-08 at 1 40 05 PM" src="https://user-images.githubusercontent.com/10423452/162496867-01d0c548-8a7a-4712-a8e6-7a67c6b93204.png">
+<img width="341" alt="Screen Shot 2022-04-08 at 1 40 15 PM" src="https://user-images.githubusercontent.com/10423452/162496870-aac36fc8-d825-43ba-a142-76bd45548c6d.png">
+
+
 ## 04-04-22
 
 **Changes**
