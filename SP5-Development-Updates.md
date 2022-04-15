@@ -1,3 +1,25 @@
+## 04-15-22
+
+**Changes**
+  - UI changes for Guides Index page
+  - Miscellaneous UI changes
+  - Pluslet creation
+  - Pluslet deletion
+  - UUID for Pluslets and Tabs
+  - Implemented CKEditor into Pluslet component
+  - Fixed Section flash when deleted
+  - Implemented Immer library https://immerjs.github.io/immer/ for immutable data structures
+  
+**Going Forward**
+  - More UI optimization
+  - CKEditor for Pluslets, integrate for Symfony forms
+
+**Screenshots**
+
+<img width="1027" alt="Screen Shot 2022-04-15 at 1 18 57 PM" src="https://user-images.githubusercontent.com/10423452/163601335-bcc5a1fc-e597-45e4-9073-7188e5260d4e.png">
+
+
+
 ## 04-08-22
 
 **Changes**
