@@ -1,3 +1,52 @@
+## 05-06-22
+
+**Changes**
+* Added visual effect where hovering over Add Pluslet button shows the text and changes color
+* Added visual effect where hovering over Add Section button shows the text and changes color
+* Added styles to Pluslet action buttons
+* Added styles to Section action buttons
+* Config site architecture added
+* Config service added
+* Implemented sharing of CKEditor custom configuration for both Symfony forms and React instances
+* Added record-token component as a sidebar to Guide Builder page
+* Implemented Media API within API Platform to support file uploads from the client
+* Changed Guide Builder to only allow one editable pluslet at any given time
+* Implemented update mutation and optimistic update for pluslet content changes
+* Established two modes for a Pluslet: view mode and edit mode
+* View mode is a read only format that displays pluslet content as they would appear on the frontend
+* Edit mode allows staff to edit content for that particular Pluslet
+* Made Pluslet Title editable
+* Added keyboard shortcut (CTRL + S on Windows, COMMAND + S on Mac) for saving a Pluslet while in edit mode
+* Added autosave for Pluslets
+* Content saves as you type or make changes
+* Added functionality for Sections to change size while dragging to make them easier to move and rearrange
+* Added react-toastify for toast messages
+* Added an edit/save button that toggles between edit and view mode for Pluslet
+* Added ability to add a token to the active CKEditor’s cursor location by clicking on the result within the off-canvas Record-Search component
+* Implemented Tokenizer for frontend that reads all tokens on the page and updates with up to date information from the database
+* Add media-browser react component as an off-canvas to Guide Builder
+* Shows current staff’s media uploads
+* Allows staff to upload their own files
+* Uses dropzone for dynamic drag and drop media uploading
+* Refactored MediaController to offload repetitive tasks to MediaService
+* Added file validation for uploads from Media Upload API endpoint
+
+
+**Going Forward**
+* Styles for Media and upload pages
+* Record component
+* Implement functionality where hovering over a Pluslet adds a background style to distinguish
+* Implement functionality where while dragging a Pluslet reduce height and only show title bar area
+* Pluslet controls only show when hovering over or is in editing mode
+* Ability to switch between different column types for an existing Section
+* Add edit Guide controller
+* Implement component for edit guide metadata on Guide Builder page
+* Show Modal dialog/warning for delete operations within Guides
+
+**Screenshots**
+
+
+
 ## 04-15-22
 
 **Changes**
