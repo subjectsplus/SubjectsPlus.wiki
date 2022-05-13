@@ -1,3 +1,36 @@
+## 05-13-22
+
+**Changes**
+  - Add Frontend Symfony components for Subjects, Staff, Databases, and FAQs
+    + Includes Controllers, Services, and Repositories
+  - Created a ThemeService that handles twig files in separate frontend theme directories
+  - Extended AbstractController so that a FrontendBaseController overrides the render function to incorporate the ThemeService
+  - Auto-generation and auto-removal of Media Attachments
+    + Implemented auto-generation of MediaAttachment entity when a media item is added to a Pluslet or FAQ
+    + Implemented auto-removal of MediaAttachment entity when a media item is removed from a Pluslet or FAQ, or the Pluslet or FAQ is deleted entirely
+  - Using the Media-Browser component, staff can choose between using a "Small", "Medium", or "Large" size when inserting images into their Guide or FAQ
+    + While hovering over the text for choosing a size, the width by height measurement in pixels appears as a tooltip
+  - New page for editing details/metadata of an existing guide
+  - Added a unique constraint for a Guide's short form (pretty URL) and subject/title that ensures no duplicate values
+  - Hovering over a Pluslet adds a grey background style to distinguish it as the active Pluslet
+  - Pluslet controls only show when hovering over the Pluslet or the Pluslet is in editing mode
+  - Added "Suppressed" to visibility options for a Guide
+  - Show Modal dialog/warning for delete operations within Guides
+  - When using either the Record-Search or Media-Browser component in an off canvas, using one will close the other off canvas if it is active
+  - Styling for Media Upload Form and recent uploads
+  - Initial SASS setup for frontend
+  - Initial setup for CSS custom properties for theming
+  
+
+**Going Forward**
+  - Implement functionality where while dragging a Pluslet reduce height and only show title bar area
+  - Ability to switch between different column types for an existing Section
+  - Implement component for edit guide metadata on Guide Builder page
+  - Render guide through frontend controller and template
+  - Styles for Media Upload screens
+  - Styles for frontend
+  - Retrieve data for frontend subjects, staff, databases, faqs
+
 ## 05-06-22
 
 **Changes**
