@@ -31,6 +31,13 @@
   - Styles for frontend
   - Retrieve data for frontend subjects, staff, databases, faqs
 
+**Screenshots**
+
+<img width="1729" alt="Screen Shot 2022-05-13 at 2 49 34 PM" src="https://user-images.githubusercontent.com/10423452/168364194-c8456cc7-2258-4b04-94a8-802293ce348d.png">
+<img width="1358" alt="Screen Shot 2022-05-13 at 2 52 30 PM" src="https://user-images.githubusercontent.com/10423452/168364291-22dd3127-e9a4-46a0-9a53-19b7387eb803.png">
+<img width="1353" alt="Screen Shot 2022-05-13 at 2 52 57 PM" src="https://user-images.githubusercontent.com/10423452/168364322-4e224c7b-c33f-483a-98cc-8a488d457cea.png">
+<img width="1352" alt="Screen Shot 2022-05-13 at 2 53 57 PM" src="https://user-images.githubusercontent.com/10423452/168364334-1d36d057-9109-4fa1-ab43-832350beff4b.png">
+
 ## 05-06-22
 
 **Changes**
