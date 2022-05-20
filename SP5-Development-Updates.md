@@ -1,3 +1,26 @@
+## 05-20-22
+
+**Changes**
+- Implement functionality where while dragging a Pluslet reduce height and only show title bar area
+- Ability to switch between different column types for an existing Section
+- Implement component for edit guide metadata on Guide Builder page
+- Created SectionColumn component as part of Section component refactor
+- Add range filter in API for Pluslet entity’s pcolumn and prow properties
+- Styles for Insert Media Offcanvas React Component (upload form and list display)
+- Link to Guides/Faqs frontend from backend
+
+**Going Forward**
+- Render guide through frontend controller and template
+- Styles for Media Upload screens
+- Styles for frontend
+- Styles for Guide Metadata Offcanvas in Guide Builder
+- Doctrine caches: Result, Metadata, Query
+- Cache Service
+
+**Screenshots**
+
+
+
 ## 05-13-22
 
 **Changes**
