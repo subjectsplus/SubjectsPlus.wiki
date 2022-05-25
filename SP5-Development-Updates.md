@@ -1,3 +1,33 @@
+## 05-25-22
+
+**Changes**
+  - Change shortform url for Guide to restrict to alphanumerical format
+    + Implement migration for existing Guide’s shortform that changes to the aforementioned format
+  - While dragging a Section, other Sections are resized for easier organization
+  - When creating a new Pluslet, it is editable in the Guide Builder by default
+  - When Pluslet dropdown is active, hovering away from the Pluslet will no longer hide the dropdown
+  - Styles for Media Upload screens
+  - Styles for Guide Metadata Offcanvas in Guide Builder
+  - Change Layout for New Guide
+  - Miscellaneous styles, translation changes
+
+
+**Going Forward**
+  - Styles for frontend
+  - Render guide through frontend controller and template
+  - While dragging a Pluslet, other Pluslet will be resized for easier organization
+  - Configuration for Mime Type Icons
+
+
+**Screenshots**
+
+<img width="1347" alt="Screen Shot 2022-05-25 at 12 32 00 PM" src="https://user-images.githubusercontent.com/10423452/170316188-8d8dad58-7a9d-4434-8c12-6b8325595f76.png">
+<img width="1200" alt="Screen Shot 2022-05-25 at 12 32 16 PM" src="https://user-images.githubusercontent.com/10423452/170316200-8a00780a-cfe5-49f8-b328-6d0befec45de.png">
+<img width="1161" alt="Screen Shot 2022-05-25 at 12 32 41 PM" src="https://user-images.githubusercontent.com/10423452/170316204-08e5bba2-45b4-4173-80fa-b9f12215d972.png">
+<img width="1161" alt="Screen Shot 2022-05-25 at 12 32 58 PM" src="https://user-images.githubusercontent.com/10423452/170316206-27c639ca-cb55-413f-b4cc-8b4d0d6fbf5d.png">
+<img width="1174" alt="Screen Shot 2022-05-25 at 12 33 14 PM" src="https://user-images.githubusercontent.com/10423452/170316208-85359e3b-6264-4796-b443-db04e52c1bf6.png">
+
+
 ## 05-20-22
 
 **Changes**
