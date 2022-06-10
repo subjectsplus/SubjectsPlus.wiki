@@ -1,3 +1,33 @@
+## 06-10-22
+
+**Changes**
+  - A shortform/slug generator is now available for the create/edit guide form
+  - While dragging a Pluslet, other Pluslets are resized for easier organization
+  - While dragging a Pluslet, the background color of all droppable columns are changed
+  - The Pluslet title now serves as the drag handle for the Pluslet
+  - Configuration for Mime Type Icons
+  - Disabled search for react-select single element dropdown
+  - Hide the image plugin in CKEditor
+  - Rename the term “Record(s)” to “Resource(s)”
+  - Rename the term “Pluslet(s)” to “Box(es)”
+  - Option to change image size in media-browser component is only enabled when more than one image size is available
+  - Divide Pluslet component into smaller components such as EditableTitle and ActionsContainer that will potentially be shared amongst other Pluslet types
+  - Offcanvas are now hidden when clicking on another tab or saving a 
+  - Guide Box UI updates/labels
+
+
+**Going Forward**
+  - Record CRUD in the backend
+  - Databases index on the frontend
+  - Guide public view proof of concept
+  - Render frontend portion of guide
+  - Implement remaining Pluslet types 
+  - Frontend Theme Customizations
+
+**Screenshots**
+
+
+
 ## 05-25-22
 
 **Changes**
