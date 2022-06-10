@@ -26,6 +26,9 @@
 
 **Screenshots**
 
+<img width="1148" alt="Screen Shot 2022-06-10 at 1 39 32 PM" src="https://user-images.githubusercontent.com/10423452/173122020-30f6b019-1bbb-44fe-9a3e-bf5debc80dc4.png">
+<img width="1367" alt="Screen Shot 2022-06-10 at 1 41 28 PM" src="https://user-images.githubusercontent.com/10423452/173122064-cd1de20d-5870-4330-84c0-1a8f372be489.png">
+<img width="547" alt="Screen Shot 2022-06-10 at 1 42 49 PM" src="https://user-images.githubusercontent.com/10423452/173122096-4444641a-3acf-4c12-918c-5f6b7e2bb0de.png">
 
 
 ## 05-25-22
