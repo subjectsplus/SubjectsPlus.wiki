@@ -1,3 +1,28 @@
+## 06-16-22
+
+**Changes**
+  - Guide public view proof of concept
+    + Guide public view with layout, tabs, sections, and pluslet types inclduing Basic, Subject Specialist, Google search, scholar, and books.
+  - Subject Specialist Pluslet public view backwards compatibility
+  - Google search, scholar, books search form public view backwards compatibility
+  - Pluslet public view backwards compatibility required converting the pluslet.extra field to json type.
+  - HTML5Video pluslet public view backwards compatibility
+
+
+**Going Forward**
+  - Theme Navigation switcher
+  - LinkList pluslet public view backwards compatibility
+  - BookList pluslet public view backwards compatibility
+
+
+**Screenshots**
+
+<img width="1223" alt="Screen Shot 2022-06-16 at 3 18 53 PM" src="https://user-images.githubusercontent.com/10423452/174149082-50fe70f5-0606-4d04-8acc-862fc38b8d6d.png">
+<img width="1218" alt="Screen Shot 2022-06-16 at 3 19 20 PM" src="https://user-images.githubusercontent.com/10423452/174149085-a8be3eb1-b234-425e-bf1f-2e0b2a4c5685.png">
+<img width="1233" alt="Screen Shot 2022-06-16 at 3 21 51 PM" src="https://user-images.githubusercontent.com/10423452/174149089-467c0013-03b1-4c71-8052-2b4e22604fb9.png">
+
+
+
 ## 06-10-22
 
 **Changes**
