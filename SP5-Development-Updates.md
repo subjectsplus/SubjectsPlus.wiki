@@ -20,6 +20,9 @@
 
 **Screenshots**
 
+<img width="1228" alt="Screen Shot 2022-06-24 at 1 26 44 PM" src="https://user-images.githubusercontent.com/10423452/175612497-f3f5e5be-31c3-4f62-8661-c9c1b1ade929.png">
+<img width="1221" alt="Screen Shot 2022-06-24 at 1 29 08 PM" src="https://user-images.githubusercontent.com/10423452/175612500-4c2215f0-ace2-4bd0-9392-df8bbe4b65f0.png">
+<img width="1236" alt="Screen Shot 2022-06-24 at 1 29 27 PM" src="https://user-images.githubusercontent.com/10423452/175612503-a9361d08-a0fb-4daf-a550-1acd5d4cbfdb.png">
 
 
 
