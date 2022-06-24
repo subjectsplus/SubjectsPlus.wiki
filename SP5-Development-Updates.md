@@ -1,3 +1,29 @@
+## 06-24-22
+
+**Changes**
+  - Create Twig Extension for native lazy loading for images
+  - Make videos responsive and lazy loaded
+  - Implement the “Clone” Pluslet type
+  - Implement Tab redirect for Guides
+  - Improved indexing of record tokens in CKEditor
+    + Usage of global namespace window to keep track of records that have already been indexed
+  - Double clicking a Pluslet now only changes the Pluslet to edit mode rather than toggling
+  - Link List migration proof of concept
+    + Identified ability to manipulate the html of the link lists through doctrine migration
+    + Pattern will be used for all future migrations that involve html manipulation
+
+
+**Going Forward**
+  - Default navigation
+  - Fully migrate Link List
+  - Implement BookList
+
+**Screenshots**
+
+
+
+
+
 ## 06-16-22
 
 **Changes**
