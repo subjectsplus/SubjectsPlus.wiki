@@ -1,3 +1,23 @@
+## 07-08-22
+
+**Changes**
+  - Customizable and responsive footer
+  - Research guides lading page - frontend, customizable
+
+
+**Going Forward**
+  - Custom options for guides
+  - Mobile display for tabs - show as dropdown
+  - Mockup for theme config settings screen
+  - SubjectsSpecialist Pluslet
+  - BookList Pluslet
+  - Refactor to TypeScript
+
+**Screenshots**
+<img width="1447" alt="Screen Shot 2022-07-08 at 1 23 56 PM" src="https://user-images.githubusercontent.com/10423452/178041230-80e9a07c-e90e-438f-92aa-312fd95b528a.png">
+
+
+
 ## 07-01-22
 
 **Changes**
