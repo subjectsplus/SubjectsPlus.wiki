@@ -15,7 +15,8 @@
 **Screenshots**
 
 <img width="602" alt="Screen Shot 2022-07-15 at 1 22 33 PM" src="https://user-images.githubusercontent.com/10423452/179276469-5b7d4439-5f9b-4fd6-8380-0035764eeb40.png">
-
+<img width="436" alt="Screen Shot 2022-07-15 at 2 05 41 PM" src="https://user-images.githubusercontent.com/10423452/179285144-fec35218-e4fa-4498-94a3-30d9de47fc67.png">
+<img width="437" alt="Screen Shot 2022-07-15 at 2 06 17 PM" src="https://user-images.githubusercontent.com/10423452/179285147-a6b0ded0-c1b3-4d73-acf0-39a409adc8d7.png">
 
 
 ## 07-08-22
