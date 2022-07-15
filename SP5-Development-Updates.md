@@ -1,3 +1,23 @@
+## 07-15-22
+
+**Changes**
+  - Refactor of Guide Builder, Guide Metadata, Media Browser and Record Search components into TypeScript
+  - Pluslet component has been refactored to allow for the rendering of different types of Pluslet
+  - Clicking on the add new tab button now opens a form in a modal to input tab name, visibility, and external url beforehand
+  - Migrate SubjectSpecialist Pluslet extra field into new format
+  - Implemented render of SubjectSpecialist in Guide Builder
+  
+
+**Going Forward**
+  - Implement save functionality for SubjectSpecialist
+  - Implement BookList
+
+**Screenshots**
+
+<img width="602" alt="Screen Shot 2022-07-15 at 1 22 33 PM" src="https://user-images.githubusercontent.com/10423452/179276469-5b7d4439-5f9b-4fd6-8380-0035764eeb40.png">
+
+
+
 ## 07-08-22
 
 **Changes**
