@@ -1,3 +1,36 @@
+## 07-22-22
+
+**Changes**
+  - Implemented save functionality for SubjectSpecialist
+  - Clicking on Add Pluslet now allows you to choose amongst different Pluslet types
+  - Added config values for small, medium, and large image dimensions
+  - Added link to edit guide on guide metadata offcanvas
+  - Added functionality for assigning staff to a guide
+  - Staff Photo upload is now available and shows up within staff profile and SubjectSpecialist
+  - Add open graph tags
+  - Theme separation
+  - UM customizations: navigation and mega menus
+  
+
+**Going Forward**
+  - Implement BookList
+  - Implement Table of Contents
+  - Guide and FAQ search
+  - UM customizations: mega footer
+  - Styles for Subject Specialist
+
+
+**Screenshots**
+
+<img width="1179" alt="Screen Shot 2022-07-22 at 1 34 30 PM" src="https://user-images.githubusercontent.com/10423452/180501134-d3ed39ab-d401-4dae-94ce-7a0ec17ad550.png">
+<img width="1184" alt="Screen Shot 2022-07-22 at 1 34 41 PM" src="https://user-images.githubusercontent.com/10423452/180501138-a5dd1097-8aae-4f08-bb85-1cb4b4997f90.png">
+<img width="1176" alt="Screen Shot 2022-07-22 at 1 34 49 PM" src="https://user-images.githubusercontent.com/10423452/180501140-8f39a9de-0f33-4dd0-b83f-333c3a4fc55c.png">
+<img width="1176" alt="Screen Shot 2022-07-22 at 1 35 37 PM" src="https://user-images.githubusercontent.com/10423452/180501145-5a36d89a-95ff-4aeb-8b81-b498cdb76027.png">
+<img width="1184" alt="Screen Shot 2022-07-22 at 1 36 00 PM" src="https://user-images.githubusercontent.com/10423452/180501147-bd240ce1-a0fb-464c-befb-052ac139f2da.png">
+<img width="1181" alt="Screen Shot 2022-07-22 at 1 36 21 PM" src="https://user-images.githubusercontent.com/10423452/180501148-2d45c12f-6623-4924-a6e2-2ca91595aa24.png">
+
+
+
 ## 07-15-22
 
 **Changes**
