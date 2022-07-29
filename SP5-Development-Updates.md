@@ -1,3 +1,32 @@
+## 07-29-22
+
+**Changes**
+  - BookList Pluslet complete
+    + Pull book metadata including cover thumbnail by ISBN from Primo, Google Books, Open Library
+    + Title Author, Date, ISBN Sortable
+  - UM customizations: mega footer, mobile toolbar
+  - Guide tab select functionality in mobile (frontend)
+  - Custom styling for select (dropdown)
+  
+
+**Going Forward**
+  - Table of Content Pluslets
+  - BookList Pluslet Migration
+  - FAQ Search
+  - Guide 
+  - Styles for Booklist, Subject Specialist, etc
+
+
+**Screenshots**
+
+<img width="1181" alt="Screen Shot 2022-07-29 at 4 10 56 PM" src="https://user-images.githubusercontent.com/10423452/181836719-dc36ebc3-bcdb-4d78-8069-9ad281f5862c.png">
+<img width="1179" alt="Screen Shot 2022-07-29 at 4 11 53 PM" src="https://user-images.githubusercontent.com/10423452/181836722-7ab4f902-1a1e-4013-af13-71d6d1ec0299.png">
+<img width="1166" alt="Screen Shot 2022-07-29 at 4 12 35 PM" src="https://user-images.githubusercontent.com/10423452/181836727-0a6cadcf-99cb-47c0-a1c0-3d6276c81bf9.png">
+<img width="1181" alt="Screen Shot 2022-07-29 at 4 12 42 PM" src="https://user-images.githubusercontent.com/10423452/181836731-e5cbbbb6-1653-4ae0-beb8-6045cc941c13.png">
+<img width="1202" alt="Screen Shot 2022-07-29 at 4 12 51 PM" src="https://user-images.githubusercontent.com/10423452/181836732-3f95df71-fd3d-48da-97c8-01ceff532343.png">
+<img width="493" alt="Screen Shot 2022-07-29 at 4 13 56 PM" src="https://user-images.githubusercontent.com/10423452/181836734-d41bdd3e-7f9a-452d-8f49-28a80aecbfc5.png">
+
+
 ## 07-22-22
 
 **Changes**
