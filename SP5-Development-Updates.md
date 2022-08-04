@@ -14,6 +14,15 @@
 
 **Screenshots**
 
+<img width="1172" alt="Screen Shot 2022-08-04 at 11 29 47 AM" src="https://user-images.githubusercontent.com/10423452/182888477-ee7ecf74-08a7-4f8d-a15f-3495d7aaa063.png">
+<img width="1163" alt="Screen Shot 2022-08-04 at 11 30 00 AM" src="https://user-images.githubusercontent.com/10423452/182888487-53c89134-82be-46dc-be16-140f4e031593.png">
+<img width="1173" alt="Screen Shot 2022-08-04 at 11 30 53 AM" src="https://user-images.githubusercontent.com/10423452/182888488-381d6bbd-e96a-4728-ae6c-65ace961bdcf.png">
+<img width="1171" alt="Screen Shot 2022-08-04 at 11 31 14 AM" src="https://user-images.githubusercontent.com/10423452/182888490-c4f266e4-00da-48d3-a9d8-63e705763901.png">
+<img width="1181" alt="Screen Shot 2022-08-04 at 11 31 32 AM" src="https://user-images.githubusercontent.com/10423452/182888495-da367cb3-08a8-458c-9368-d749d0302617.png">
+<img width="1184" alt="Screen Shot 2022-08-04 at 11 32 39 AM" src="https://user-images.githubusercontent.com/10423452/182888497-46e8cb7b-f130-4f2e-86df-fbcaa4e8e048.png">
+<img width="1174" alt="Screen Shot 2022-08-04 at 11 33 05 AM" src="https://user-images.githubusercontent.com/10423452/182888500-cc146e45-b099-4e6b-881d-0662b8c0c51b.png">
+<img width="1164" alt="Screen Shot 2022-08-04 at 11 33 28 AM" src="https://user-images.githubusercontent.com/10423452/182888501-051409c1-43b4-4933-ab18-3b14dd624712.png">
+<img width="1180" alt="Screen Shot 2022-08-04 at 11 37 57 AM" src="https://user-images.githubusercontent.com/10423452/182888505-3e5b7054-6d72-4f87-aca0-60c555d593f2.png">
 
 
 
