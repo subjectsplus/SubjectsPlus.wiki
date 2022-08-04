@@ -1,3 +1,22 @@
+## 08-04-22
+
+**Changes**
+  - Completion of Guide Search
+  - Completion of BookList Pluslet Migration Component
+  - Table of Contents v2 implemented with save and view functionality
+  - General styles for guides
+  - Styling for Subject Specialist (frontend/backend) using default staff image
+
+**Going Forward**
+  - AG grid customizations
+  - Booklist pluslet styles
+
+
+**Screenshots**
+
+
+
+
 ## 07-29-22
 
 **Changes**
