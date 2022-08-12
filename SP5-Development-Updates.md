@@ -1,3 +1,35 @@
+## 08-12-22
+
+**Changes**
+  - AG Grid customizations
+  - Update styles for guide builder
+    + Spacing between pluslet boxes
+  - remove node-sass and replace with sass
+  - SubjectSpecialist styling
+  - Misc styles
+  - Retrieve Staff by alpha in Guide Metadata, subjectspecialist pluslet
+
+**Going Forward**
+  - BookList styles
+  - Database list tokens for the frontend styles
+  - Fix delete bug in Config
+  - Record CRUD
+  - Record AG Grid
+  - Record table refactor
+  - Staff page backend styles
+
+**Screenshots**
+
+<img width="1192" alt="Screen Shot 2022-08-12 at 12 52 55 PM" src="https://user-images.githubusercontent.com/10423452/184407653-0da1c70f-a15c-428e-9cc9-4b2e38c1e83b.png">
+<img width="1181" alt="Screen Shot 2022-08-12 at 12 53 10 PM" src="https://user-images.githubusercontent.com/10423452/184407657-c9f507ed-fe26-4e45-9f27-df5c749d824f.png">
+<img width="1161" alt="Screen Shot 2022-08-12 at 12 54 12 PM" src="https://user-images.githubusercontent.com/10423452/184407660-bac4cb57-89c0-473b-a516-0794f2401590.png">
+<img width="416" alt="Screen Shot 2022-08-12 at 12 55 15 PM" src="https://user-images.githubusercontent.com/10423452/184407663-5e99e3c0-3c1f-42f4-82e6-7fccb633d5e3.png">
+<img width="396" alt="Screen Shot 2022-08-12 at 12 55 23 PM" src="https://user-images.githubusercontent.com/10423452/184407666-a8599143-2ee0-49a2-ab7a-0212a6bd200b.png">
+<img width="1225" alt="Screen Shot 2022-08-12 at 12 56 35 PM" src="https://user-images.githubusercontent.com/10423452/184407668-28a299a7-2bc8-41a5-87cb-979e9e3eb6a0.png">
+<img width="1169" alt="Screen Shot 2022-08-12 at 12 57 15 PM" src="https://user-images.githubusercontent.com/10423452/184407669-3cf3b9d8-5556-40b2-8126-42fba17d8d43.png">
+
+
+
 ## 08-04-22
 
 **Changes**
