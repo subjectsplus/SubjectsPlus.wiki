@@ -1,3 +1,22 @@
+## 08-19-22
+
+**Changes**
+  - Upgrade Symfony from 5.3 to 5.4
+  - BookList styles updated
+  - Table of Content styles updated
+
+**Going Forward**
+  - Record CRUD
+  - Record AG Grid
+  - Record table refactor
+  - Staff page backend styles
+
+**Screenshots**
+
+<img width="1181" alt="Screen Shot 2022-08-19 at 12 08 05 PM" src="https://user-images.githubusercontent.com/10423452/185661351-6827cb10-6cc2-4e7e-a798-e601ccb913e4.png">
+<img width="1174" alt="Screen Shot 2022-08-19 at 12 08 25 PM" src="https://user-images.githubusercontent.com/10423452/185661356-ceedb11b-586b-4283-849f-f3fc2cf0d669.png">
+
+
 ## 08-12-22
 
 **Changes**
