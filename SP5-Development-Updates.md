@@ -1,3 +1,25 @@
+## 08-26-22
+
+**Changes**
+  - Staff profile image added to backend menu and dashboard
+  - Render guide content on UM theme (frontend)
+  - Refactor FAQ index page markup (backend)
+  - Users index page (markup)
+
+
+**Going Forward**
+  - Users New/Edit form
+  - User Public Profile page (frontend)
+  - People landing page (frontend)
+  - Record CRUD
+  - Record AG Grid
+  - Record table refactor
+  - Staff page backend styles
+
+
+**Screenshots**
+
+
 ## 08-19-22
 
 **Changes**
