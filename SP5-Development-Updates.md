@@ -1,3 +1,31 @@
+## 09-02-22
+
+**Changes**
+  - Users index backend styles
+  - Users New/Edit form
+  - User show page
+  - User Public Profile page (frontend)
+  - People A-Z landing page with filter/sort (frontend) 
+
+
+**Going Forward**
+  - Department Index
+  - Department New/Edit Form
+  - Record Form
+  - Record Index
+
+**Screenshots**
+
+<img width="1196" alt="Screen Shot 2022-09-02 at 1 29 29 PM" src="https://user-images.githubusercontent.com/10423452/188223600-62f07ec7-3f46-482a-963c-d847ff67f3fb.png">
+<img width="1187" alt="Screen Shot 2022-09-02 at 1 31 42 PM" src="https://user-images.githubusercontent.com/10423452/188223608-61ce8338-3e34-49ab-9147-6b76a05cbcac.png">
+<img width="1207" alt="Screen Shot 2022-09-02 at 1 32 02 PM" src="https://user-images.githubusercontent.com/10423452/188223610-a9bcf0ac-d3a9-4e25-8a87-128d9c4b3f75.png">
+<img width="1201" alt="Screen Shot 2022-09-02 at 1 33 24 PM" src="https://user-images.githubusercontent.com/10423452/188223615-00d83785-4519-448b-b299-5babe04118bd.png">
+<img width="1192" alt="Screen Shot 2022-09-02 at 1 33 42 PM" src="https://user-images.githubusercontent.com/10423452/188223616-7921800e-64d1-4e9e-85c1-2010a1102dc7.png">
+<img width="1179" alt="Screen Shot 2022-09-02 at 1 34 08 PM" src="https://user-images.githubusercontent.com/10423452/188223618-3621fa79-817e-42be-a558-c26ad9650650.png">
+
+
+
+
 ## 08-26-22
 
 **Changes**
