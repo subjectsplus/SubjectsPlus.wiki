@@ -1,3 +1,26 @@
+## 09-23-22
+
+**Changes**
+  - Department Index (Public and Admin views)
+  - Department Single Page (Public view)
+  - Department New/Edit Form
+  - Subject Librarians Mockup Public view 
+  - Misc Styles
+
+
+**Going Forward**
+  - FAQ Index
+  - Config Mockup UI
+
+**Screenshots**
+<img width="1243" alt="Screen Shot 2022-09-23 at 11 58 59 AM" src="https://user-images.githubusercontent.com/10423452/192010279-30dbe61a-afb9-4fea-8ff2-ea3b3ec70bbb.png">
+<img width="1164" alt="Screen Shot 2022-09-23 at 11 59 19 AM" src="https://user-images.githubusercontent.com/10423452/192010282-de78f12a-ff07-4b7b-988e-b589f251d0dd.png">
+<img width="1161" alt="Screen Shot 2022-09-23 at 12 02 17 PM" src="https://user-images.githubusercontent.com/10423452/192010285-1e6221ba-3e8c-4cad-85b9-fef2eab9438b.png">
+<img width="562" alt="Screen Shot 2022-09-23 at 12 02 30 PM" src="https://user-images.githubusercontent.com/10423452/192010292-e02beca3-f653-485f-91f7-87f7247f44d6.png">
+<img width="1364" alt="Screen Shot 2022-09-23 at 12 02 55 PM" src="https://user-images.githubusercontent.com/10423452/192010293-b821b5da-a849-4af2-85bb-fd3c60ed9a9e.png">
+<img width="568" alt="Screen Shot 2022-09-23 at 12 03 06 PM" src="https://user-images.githubusercontent.com/10423452/192010295-6eb3d4d6-d6ba-407e-bf19-f44b1b28fad1.png">
+
+
 ## 09-02-22
 
 **Changes**
