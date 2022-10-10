@@ -1,3 +1,27 @@
+## 10-10-22
+
+**Changes**
+  - FAQ Frontend Index
+  - FAQ Frontend Collection Lists
+  - FAQ Single Q&A Page
+  - Create New Record
+  - Refactor Title and Location Tables into Record Table
+
+
+**Going Forward**
+  - Record Frontend Index
+  - Record Backend Index
+  - Record Form
+  - Record Show
+
+**Screenshots**
+
+<img width="1194" alt="Screen Shot 2022-10-10 at 11 01 00 AM" src="https://user-images.githubusercontent.com/10423452/194917823-676f5dcc-e8d7-4305-96c5-d6dd47560cf3.png">
+<img width="1197" alt="Screen Shot 2022-10-10 at 11 01 39 AM" src="https://user-images.githubusercontent.com/10423452/194917824-914acdd4-fb1f-4ad8-8aa9-fb201d3cf8c6.png">
+<img width="1168" alt="Screen Shot 2022-10-10 at 11 02 52 AM" src="https://user-images.githubusercontent.com/10423452/194917826-b32632e5-ad67-499b-9283-cd203d37270e.png">
+<img width="1186" alt="Screen Shot 2022-10-10 at 11 03 13 AM" src="https://user-images.githubusercontent.com/10423452/194917827-adc99317-cac5-4197-a9b6-4507b3d32287.png">
+
+
 ## 09-23-22
 
 **Changes**
