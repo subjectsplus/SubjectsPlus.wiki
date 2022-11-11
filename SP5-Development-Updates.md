@@ -1,3 +1,25 @@
+## 11-11-22
+
+**Changes**
+  - Record Form
+  - Record Show
+  - Record AG Grid Mockup
+  - Set api-platform to v 2.6.8 - 2.7 causes logout to fail
+
+**Going Forward**
+  - AG Grid for Records
+  - Record API replaces Title/Location API
+  - Databases Frontend Index
+  - Guide Management Admin page mockup
+  - Databases by Subject Admin page mockup
+  - Config Admin page mockup
+
+**Screenshots**
+
+<img width="1363" alt="Screenshot 2022-11-11 at 11 44 29 AM" src="https://user-images.githubusercontent.com/10423452/201391411-80f10b82-0cfa-4319-a991-266d4feab8d7.png">
+<img width="1350" alt="Screenshot 2022-11-11 at 11 44 43 AM" src="https://user-images.githubusercontent.com/10423452/201391413-04d00e04-93c2-4317-93c2-579cae50a54e.png">
+<img width="1367" alt="Screenshot 2022-11-11 at 11 45 24 AM" src="https://user-images.githubusercontent.com/10423452/201391416-6be857a9-f2eb-4336-b2ae-577bd2fe3886.png">
+
 ## 10-10-22
 
 **Changes**
