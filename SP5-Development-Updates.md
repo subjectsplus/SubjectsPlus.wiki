@@ -1,3 +1,16 @@
+## 04-14-23
+
+**Changes**
+  - Add people under department index and department page
+  - (https://github.com/subjectsplus/SubjectsPlus5/pull/72)
+ 
+
+**Going Forward**
+  - Refactor StaffController so that get staff uses the Repository/Service pattern. getDoctrine is deprecated in symfony 5.4.
+
+**Screenshots**
+<img width="1027" alt="Screenshot 2023-04-14 at 2 42 39 PM" src="https://user-images.githubusercontent.com/10423452/232130413-fee35c6a-603e-4c5b-8b7c-6b6a208d3e70.png">
+
 
 ## 04-13-23
 
