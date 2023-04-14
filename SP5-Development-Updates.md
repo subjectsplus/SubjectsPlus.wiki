@@ -3,9 +3,9 @@
 
 **Changes**
   - Sort subjects in subject librarian and staff profile pages
-  - [https://github.com/subjectsplus/SubjectsPlus5/pull/69]
+  - (https://github.com/subjectsplus/SubjectsPlus5/pull/69)
   - Create drop title id in record table migration file
-  - [https://github.com/subjectsplus/SubjectsPlus5/pull/70]
+  - (https://github.com/subjectsplus/SubjectsPlus5/pull/70)
 
 **Going Forward**
   - Refactor StaffController so that get staff uses the Repository/Service pattern. getDoctrine is deprecated in symfony 5.4.
