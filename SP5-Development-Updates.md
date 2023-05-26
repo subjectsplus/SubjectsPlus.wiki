@@ -112,11 +112,14 @@
 
 **Going Forward**
 
+* Sprint to add User Auth, ACL, and File Management
+
 **Screenshots**
 
 <img width="1016" alt="Screenshot 2023-05-26 at 3 33 36 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/9aa2db4d-aa35-4afc-8fad-0beb3d644442">
 <img width="997" alt="Screenshot 2023-05-26 at 3 33 53 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/32520cf9-8087-4190-a4a2-7adc336085e4">
 <img width="984" alt="Screenshot 2023-05-26 at 3 38 18 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/5857b207-d283-4756-8c4c-818b11845c55">
+<img width="1003" alt="Screenshot 2023-05-26 at 3 57 58 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/9cb22496-3814-4cd0-8458-654173c1c357">
 
 
 ## 04-14-23
