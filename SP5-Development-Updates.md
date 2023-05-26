@@ -1,3 +1,124 @@
+## 05-26-23
+
+**Changes**
+* use record API instead title API for record search plugin 
+
+* set default for format and restriction for creating a new resource 
+
+* render the faqpages list as valueGetter instead cellRenderer 
+
+* created FaqSearchFaqpages and render the list as select options
+
+* add the hook for faqpages list and use it in FaqSearchFaqpages
+
+* parse faqpages json data as FaqFaqpagesType type 
+
+* get faqpages json data in template to use into the loader
+
+* get faqpages from the repo and seiralize as json
+
+* sortable for update date column on FAQs ag grid table 
+
+* take out the FAQ search bar of the old template
+
+* change line-height to lineHeight to fit the ag grid current version
+
+* add filter for faqs associate with current staff only 
+
+* add the default timezone as US/Eastern time for temporary
+
+* format content in the list column
+
+* function to get the last modified date associated the faq
+
+* add column Update Date and render it by FaqSearchResultUpdateDate
+
+* add the faqChchchangesData for the FaqSearchResults
+
+* created a new FaqChchchangesType
+
+* parse the json data as the FaqChcchchangesType
+
+* get the faqs chchchanges for the loader
+
+* get chchchanges JSON data for the faq search loader
+
+* Merge branch 'td-backend-record' into td-backend-faq
+
+* check form when the ctags is null
+
+* add staff toggle for faq
+
+* change placeholder for faq searchbar
+
+* created active(public) toggle for FAQ filter
+
+* created a searchbar with react quick filter for faq
+
+* render cells for question column as html
+
+* render cells for answer column as html
+
+* add model transformer for active to due with string & bool types
+
+* created a func for cellRender the Actions column 
+
+* created a function for getting the faq preview path
+
+* fead: created a helper for getting the faq pat
+
+* add edit and review path for FAQ in the client config
+
+* created a func for cellRender the List column of Faq ag grid react
+
+* created a func for cellRender the status column of Faq ag grid
+
+* show the faq data as ag grid react table
+
+* using data from the loader in FaqSearch 
+
+* get faq json data and pass it to the FaqSearch
+
+* created a faq type for using in react
+
+* add Faq search component loader in webpack 
+
+* get faq JSON data for the script faq search loader
+
+* use serializer to get faqs data as JSON to use in the template
+
+* add http for which link of records does not work in href
+
+* add link for Actions (edit and preview) of Resources/Records
+
+* change ctags/format tags to React Multi-select for Resource
+
+* add model transformer for eres_display and record_status 
+
+* add message for eres_display and record_status toggles 
+
+* display as CheckboxType switch for record_status for record 
+
+* display as CheckboxType switch for eres_display for record 
+
+* apply react-select style for RecordSearchLetter
+
+* add filter for Num, combine all filter to work together.
+
+* put RecordSearch back as original for Search toggle for Basic Pluslet
+
+* rename RecordSearch to RecordSearchMain
+
+
+**Going Forward**
+
+**Screenshots**
+
+<img width="1016" alt="Screenshot 2023-05-26 at 3 33 36 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/9aa2db4d-aa35-4afc-8fad-0beb3d644442">
+<img width="997" alt="Screenshot 2023-05-26 at 3 33 53 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/32520cf9-8087-4190-a4a2-7adc336085e4">
+<img width="984" alt="Screenshot 2023-05-26 at 3 38 18 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/5857b207-d283-4756-8c4c-818b11845c55">
+
+
 ## 04-14-23
 
 **Changes**
