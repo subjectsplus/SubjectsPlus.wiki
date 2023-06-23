@@ -2,9 +2,37 @@
 
 **Changes**
 
+- Choose which Subject Guides to display on Staff Page i.e. User can have, for example, 10 guides, but can select to only display 5 on their staff page.
+
+- Add Staff Profile Picture to User
+
+- Select User Permissions via Dropdown Select Menu
+
+- Select User Type, i.e. Student, Staff, Admin
+
+- Search/Filter User table via AG Grid
+
+- Department table via AG Grid
+
+- Add Booking URL field to User
+
+- Add Pronouns field to User
+
+- Staff Page display order by Department with Supervisor listed first, others by last name
+
+- User Type CRUD form
+
+- User form Supervisor displays name instead of supervisor id, same for other relations including department, permissions, and subjects.
 
 **Going Forward**
 
+- User Authentication via Shibboleth
+
+- User Permissions
+
+- Media delete
+
+- Departments performance optimization
 
 **Screenshots**
 
