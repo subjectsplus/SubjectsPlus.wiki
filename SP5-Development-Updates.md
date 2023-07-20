@@ -1,3 +1,45 @@
+## 07-20-23
+
+**Changes**
+
+- Media Manager sort, search, and filter
+
+- Filter by date
+
+- Filter by media type
+
+- Filter by user
+
+- Filter by media being used in a guide or staff photo
+
+- Admin filter by my media and all media
+
+- Search by title, caption, and alt text
+
+- Sort by location, date, user, type, title, caption, alt text
+
+- Show thumbnail
+
+- Action column with view and edit buttons
+
+
+**Going Forward**
+
+- View media in a grid format
+
+- ACL for permissions
+
+**Screenshots**
+<img width="1355" alt="Screenshot 2023-07-20 at 2 24 24 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/a6c40c0d-d987-495e-a979-1a05232d39ec">
+<img width="1357" alt="Screenshot 2023-07-20 at 2 24 39 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/7d59fca1-5357-43c5-b557-27d1a76e9e8e">
+<img width="1368" alt="Screenshot 2023-07-20 at 2 24 52 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/7d91e7a0-44b8-4ce6-9958-9729e903afd2">
+<img width="1392" alt="Screenshot 2023-07-20 at 2 25 10 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/97761d5c-d6b0-4ca1-ac45-c8abd07753c2">
+<img width="1350" alt="Screenshot 2023-07-20 at 2 25 34 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/da1e9768-98d2-498a-99f0-4e5d7e68d6e7">
+<img width="1360" alt="Screenshot 2023-07-20 at 2 25 56 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/4c511e8d-720c-490d-98a1-f2295d3e4a42">
+<img width="1353" alt="Screenshot 2023-07-20 at 2 26 04 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/09f933b2-3cf2-4de0-bc99-5e485c657d46">
+
+
+
 ## 06-23-23
 
 **Changes**
