@@ -2,9 +2,7 @@ You may use the Record tab to add a new record to SubjectsPlus.  This makes that
 
 ## Video Introduction 
 
-<youtube>0zdCv7hQZ64</youtube>
-
-''Introduction to the Admin Interface''
+[Overview of Records Tab in SP4 Admin](https://www.youtube.com/watch?v=0zdCv7hQZ64)
 
 ## Text Introduction
 
