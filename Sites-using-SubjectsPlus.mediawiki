@@ -1,14 +1,6 @@
 * [http://subjectsplus.aiias.edu/subjects/index.php Adventist International Institute of Advanced Studies (AIIAS) (Philippines)]
 * [https://subject.auca.kg/subjects/index.php American University of Central Asia (Kyrgyz Republic)]
-* [https://www.biust.ac.bw/libguides/subjects/index.php Botswana International University of Science & Technology]
-* [http://www.clevislauzon.qc.ca/biblio/sp/subjects/ Cégep de Lévis-Lauzon]
-* [http://bibliothequeduchum.ca/sp/subjects/guide.php?subject=accueil CHUM Centre de documentation (Montréal)]
-* [http://proyectos.bibliotecas.csic.es/sp/subjects/databases.php Consejo Superior de Investigaciones Cientificas (Spain)]
-* [http://www.bugalicia.gal/subjects/index.php Consorcio de Bibliotecas Universitarias de Galicia (Spain)]
-* [http://www.drew.edu/library/research/subject-databases Drew University]
-* [http://library.eiu.edu/eresources/researchguides/ Eastern Illinois University]
-* [http://lib.ewha.ac.kr/subject/subjectMain EWHA Womans University Library (Korea)]
-* [https://libweb.grinnell.edu/sp/subjects/ Grinnell College]
+
 * [http://library.hsmc.edu.hk/subjectsplus/subjects/ Hang Seng Managment College (Hong Kong)]
 * [https://www.hksyu.edu.hk/lib/SubjectsPlus/subjects/ Hong Kong Shue Yan University]
 * [http://library.iima.ac.in/subjectguide.html Indian Institute of Management Ahmedabad]
@@ -55,6 +47,15 @@ If your site isn't listed, please create a login and add it!  Or send a message 
 ==Thanks for the Memories!  Past SubjectsPlus sites, sob.==
 
 * Anderson University
+* Botswana International University of Science & Technology
+* Cégep de Lévis-Lauzon
+* CHUM Centre de documentation (Montréal)
+* Consejo Superior de Investigaciones Cientificas (Spain)
+* Consorcio de Bibliotecas Universitarias de Galicia (Spain)
+* Drew University
+* Eastern Illinois University
+* EWHA Womans University Library (Korea)
+* Grinnell College
 * Catawba College
 * Catholic Theological Union]
 * Cégep Régional de Lanaudière à Joliette
