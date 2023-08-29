@@ -2,22 +2,22 @@
 
 ## Creating a Guide
 
-<youtube>wfAHkIAKNxU</youtube>
+[Creating a Guide] (https://www.youtube.com/watch?v=wfAHkIAKNxU)
 
  See below for details.
 
 ## Adding Content to a Guide
 
-<youtube>ChDZbujx2Pw</youtube>
+[Adding Content to a Guide] (https://www.youtube.com/watch?v=ChDZbujx2Pw)
 
  See below for details.
 
 ## Content Box Types
 
-<youtube>IDOPqaUlejo</youtube>
+[Content Box Types] (https://www.youtube.com/watch?v=IDOPqaUlejo)
 
 
-<youtube>8FShMa5xOLk</youtube>
+(Content Box Types II] (https://www.youtube.com/watch?v=8FShMa5xOLk)
 
  See below for details.
 
