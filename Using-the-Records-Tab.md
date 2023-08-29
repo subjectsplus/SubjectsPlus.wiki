@@ -1,26 +1,25 @@
 You may use the Record tab to add a new record to SubjectsPlus.  This makes that content available throughout SP, so that you can edit once/update everywhere.  Additionally, all the records associated with a subject can be used to quickly generate the "All Items by Source" content of a guide.
 
-==Video Introduction ==
+## Video Introduction 
 
 <youtube>0zdCv7hQZ64</youtube>
 
 ''Introduction to the Admin Interface''
 
-==Text Introduction==
+## Text Introduction
 
 ![Records-splash](https://github.com/subjectsplus/SubjectsPlus/assets/3627120/531d4038-35cd-4328-a731-486d3c86851e)
 
-
 Above is what you see when you click on the records tab.
 
-# Navigate through your list of records using the links at the top
-# You can also navigate by the tags associated with records.  Your SubjectsPlus admin can add or remove tags from this list using Admin > Config Site
-# Click on the record you want to edit
-# Or create a new record.  You can also create a new record from the Records dropdown
+* Navigate through your list of records using the links at the top
+* You can also navigate by the tags associated with records.  Your SubjectsPlus admin can add or remove tags from this list using Admin > Config Site
+* Click on the record you want to edit
+* Or create a new record.  You can also create a new record from the Records dropdown
 
-==The Record Entry/Update Screen==
+## The Record Entry/Update Screen
 
-[[File:record-entry.png]]
+![Record-entry](https://github.com/subjectsplus/SubjectsPlus/assets/3627120/c81bd7c6-830f-4df1-bc16-debf01824f86)
 
 Okay, wow, let's go through all the numbers:
 
@@ -58,7 +57,7 @@ Okay, wow, let's go through all the numbers:
 
 17.  You can associate subjects with an item--this will make them appear on the subject groupings on the Database A-Z list.  It will also allow you to quickly generate a list of associated subjects inside your guide using the All Items by Source box type in the Guide tab.
 
-[[File:all-items.png]]
+![All-items](https://github.com/subjectsplus/SubjectsPlus/assets/3627120/6d314458-5768-4b7a-a4e2-7da3866362a8)
 
 Back to the diagram above:  Inside this Subjects box, you will see a couple of subjects associated.  There is the name, followed by the source type.  You can use the little icons to delete the subject association, to modify the source type, and to write a "description override."  Basically, the description override will replace the text from the Description field (#4) with whatever you put here, but JUST FOR THAT SUBJECT.
 
