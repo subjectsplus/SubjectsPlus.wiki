@@ -7,9 +7,6 @@
 * [http://library.iitgn.ac.in/resourceguide Indian Institute of Technology Gandhinagar]
 * [http://www.isid.ac.in/~library/lib.htm Indian Statistical Institute (Delhi)]
 * [http://guides.lancasterseminary.edu Lancaster Theological Seminary]
-* [https://libhelp.linnbenton.edu Linn-Benton Community College]
-* [http://lib.lsu.edu/sp/subjects/ Louisiana State University Libraries]
-* [http://mua.ac.ke/subjectguides/subjects/index.php Management University of Africa (Kenya)]
 * [http://subjectguides.mills.edu/ Mills College]
 * [http://library.nitrkl.ac.in/libguide/subjects/index.php National Institute of Technology Rourkela (India)]
 * [http://library.nust.ac.zw/sp/subjects/ National University of Science and Technology (Zimbabwe)]
@@ -72,6 +69,9 @@ If your site isn't listed, please create a login and add it!  Or send a message 
 * Holland College
 * Inver Hills Community College
 * Ithaca College
+* Linn-Benton Community College
+* Louisiana State University Libraries
+* Management University of Africa (Kenya)
 * Massachusetts College of Art and Design
 * McGill Career & Planning Services
 * Methodist University
