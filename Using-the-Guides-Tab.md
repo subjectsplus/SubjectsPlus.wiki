@@ -1,18 +1,18 @@
-# =Video Orientation=
+# Video Orientation
 
-## ==Creating a Guide==
+## Creating a Guide
 
 <youtube>wfAHkIAKNxU</youtube>
 
  See below for details.
 
-## ==Adding Content to a Guide==
+## Adding Content to a Guide
 
 <youtube>ChDZbujx2Pw</youtube>
 
  See below for details.
 
-## ==Content Box Types==
+## Content Box Types
 
 <youtube>IDOPqaUlejo</youtube>
 
@@ -21,7 +21,7 @@
 
  See below for details.
 
-# =Orientation=
+# Orientation
 
 [[File:guides-splash.png]]
 
@@ -43,11 +43,11 @@ The Guides tab is where you create, manage, edit and (on a sad day) delete your 
 
 6.  This probably should be turned off unless you are trying to migrate from LibGuides to SubjectsPlus.  [[Migrating from LibGuides to SubjectsPlus]].
 
-# =Creating a Guide=
+# Creating a Guide
 
 Creating a guide is a two-step process.  First, you set up the metadata for a guide (you are taken to this screen when you click "New Guide"), and then you populate your guide with content.
 
-## ==Set up Metadata==
+## Set up Metadata
 
 [[File:metadata-splash.png]]
 
@@ -77,7 +77,7 @@ This is the screen you will see when you create a new guide.  Some notes:
 
 13.  Don't worry about this :)
 
-## ==Build your Guide!==
+## Build your Guide!
 
 [[File:thywill.png]]
 
@@ -111,7 +111,7 @@ Once you have saved your metadata, you should see a pinkish message bar along th
 
 9.  This is the area where the content boxes appear.  You can drag boxes around to where you want them to sit in relation to one another.
 
-### ===Step 1:  Choose your layout===
+### Step 1:  Choose your layout
 
 You don't necessarily have to follow these steps, but you might want to start by selecting the Layouts flyout:
 
@@ -119,7 +119,7 @@ You don't necessarily have to follow these steps, but you might want to start by
 
 By default, a new guide starts with a three equal columns layout; you can change it to one of the other layouts by clicking on the different icons.  Note that if you have a guide full of content and switch from a 3 column to a 2 column layout, the "removed" column will put the boxes into one of the remaining columns.  '''Add New Section''' allows you to create more complicated layouts--for instance, start with a one column layout, then move to a three column layout, then back to a two column one.
 
-### ===Step 2:  Add a new box===
+### Step 2:  Add a new box
 
 Now select the Boxes flyout:
 
@@ -149,7 +149,7 @@ Let me explain what's happening on this screen now, with the help of our numbere
 
 10.  The content area where you type in stuff, much like a Microsoft Word document.
 
-### ===Sidebar:  The CKEditor===
+### Sidebar:  The CKEditor
 
 CKeditor, as noted, is an open source piece of software that we include with SubjectsPlus.  We have selected a slightly minimal set of widgets, but your SubjectsPlus admin should be able to add more if anything is missing.  ([[Customizing CKEditor]])  I'd like to highlight a few more of the CKEditor widgets:
 
@@ -177,7 +177,7 @@ Ugh, what?  Just don't mess with the stuff inside the double curly braces.  But 
 
 8.  This allows you to maximize the editing window if you need more space to create your masterpiece.  But keep in mind that it will all be crammed back into whatever real estate is available in your column of the public webpage.
 
-### ===Step 3.  Edit some content after you have saved it===
+### Step 3.  Edit some content after you have saved it
 
 [[File:alice.png]]
 
@@ -196,7 +196,7 @@ Note that it is now editable, with the familiar CKEditor view, and there is a bo
 * Styles:  Your SP admin can set up different box styles for you to choose from.  By default we have a couple, but they're not exciting.  
 * And then, for debugging purposes, in tiny grey print there is the ID of the box that you're working on.  This can be handy if there's an error and your admin needs to know where the problem resides.
 
-### ===Step 4. Find some content in another guide, and add it to this guide===
+### Step 4. Find some content in another guide, and add it to this guide
 
 [[File:find-boxes-flyout.png]]
 
@@ -221,7 +221,7 @@ If I click the gear icon to edit it, I see the following, which tells you where 
 
 [[File:alice-linked3.png]]
 
-### ===Step 5.  Create a Custom List===
+### Step 5.  Create a Custom List
 
 Creating a list of records, especially databases, is a common task.  Custom List is meant to make this process as easy as possible.  Here you can see I have search for "Canad" to find all things Canadian.  A rather sorry result set, but two items:
 
@@ -233,7 +233,7 @@ I can then click the plus sign to add them to a list
 
 Note that I have ticked icons for Canadian Living (which will show any icons associated with this record, like a lock for restricted), and both Description and Note for Statistics Canada (which will show both of them).  You can do different searches to add to your list, you can drag and drop the items within your list, and when you are ready you can click "Create List Box."  This will drop a new box on your page with the tokenized version of this list.  Again, save it to make it look normal.
 
-### ===Sidebar:  Using tabs===
+### Sidebar:  Using tabs
 
 As noted in Step 2 above, you can add tabs to your guide.  There you can create and organize your tabs, but the Tabs Flyout lets you do a bit more:
 
@@ -245,19 +245,19 @@ As noted in Step 2 above, you can add tabs to your guide.  There you can create 
 
 Here, you can start a new guide by grabbing the contents of selected tabs--as many or as few as you want.  Click "Create New Guide" when you are ready, and you will be taken to the Metadata screen for a new guide.  Once you fill out the metadata, and go to the Guide Creation page, you will see that the content of your selected tabs has been copied over to the new guide.
 
-### ===Sidebar:  Analytics Flyout===
+### Sidebar:  Analytics Flyout
 
 [[File:analytics-flyout.png]]
 
 The Analytics area is a bit barebones right now, but it will tell you how many hits your guide has gotten, and how many hits each of its tabs has gotten (if it has tabs).  We hope to flesh it out more in the next release.
 
-### ===Sidebar:  My Guides===
+### Sidebar:  My Guides
 
 [[File:myguides-flyout.png]]
 
 My Guides will give you a quick way to hop over to another of your guides.  Be sure to save your current guide before you move on!
 
-### ===Step 6:  Preview Your Guide===
+### Step 6:  Preview Your Guide
 
 Whenever you want to see how your guide looks on your live website, you can click the eye in the upper right corner
 
@@ -265,12 +265,12 @@ Whenever you want to see how your guide looks on your live website, you can clic
 
 If you guide is ready to be public, click the gear and in the Metadata screen set the visibility to public.  Your guide should now show up in public listings of your guides.  You can still share a draft guide with others by pointing them to the public URL.
 
-# =Copying an Existing Guide=
+# Copying an Existing Guide
 
 You can copy an existing guide from the New Guide/Metadata screen.  Click the "Copy an Existing Guide" link and select/search out your base guide from the dropdown.  You will then create a copy of all the guides contents into a newly created guide.  The new guide will have timestamps added to the Guide Name and shortform fields.  You will probably want to change these; they cannot match the original guide's name.
 
 You can also copy selected tabs from a guide into a new guide.  To do this, select the "Tabs" button in the flyout, and then select the tabs from the current guide that you want to base your new guide on.  Upon submit, this will take you to the Metadata screen for your new guide, with timestamps as above.  
 
-# =More!=
+# More!
 
 * [[Box/Pluslet Types]]  -- Some notes about the available pluslet/box types.  You can always create your own, too.
