@@ -2,28 +2,29 @@
 
 ## Creating a Guide
 
-[Creating a Guide] (https://www.youtube.com/watch?v=wfAHkIAKNxU)
+[Creating a Guide](https://www.youtube.com/watch?v=wfAHkIAKNxU)
 
  See below for details.
 
 ## Adding Content to a Guide
 
-[Adding Content to a Guide] (https://www.youtube.com/watch?v=ChDZbujx2Pw)
+[Adding Content to a Guide](https://www.youtube.com/watch?v=ChDZbujx2Pw)
 
  See below for details.
 
 ## Content Box Types
 
-[Content Box Types] (https://www.youtube.com/watch?v=IDOPqaUlejo)
+[Content Box Types I](https://www.youtube.com/watch?v=IDOPqaUlejo)
 
 
-(Content Box Types II] (https://www.youtube.com/watch?v=8FShMa5xOLk)
+[Content Box Types II](https://www.youtube.com/watch?v=8FShMa5xOLk)
 
  See below for details.
 
 # Orientation
 
-[[File:guides-splash.png]]
+![Guides-splash](https://github.com/subjectsplus/SubjectsPlus/assets/3627120/f2155400-99ed-46ad-a3e6-5633c09b6918)
+
 
 The Guides tab is where you create, manage, edit and (on a sad day) delete your guides.  Some notes on the overall splash screen:
 
@@ -49,7 +50,8 @@ Creating a guide is a two-step process.  First, you set up the metadata for a gu
 
 ## Set up Metadata
 
-[[File:metadata-splash.png]]
+![Metadata-splash](https://github.com/subjectsplus/SubjectsPlus/assets/3627120/bf49f44b-acc5-4272-8ed7-3bc2e0131d0e)
+
 
 This is the screen you will see when you create a new guide.  Some notes:
 
@@ -79,11 +81,13 @@ This is the screen you will see when you create a new guide.  Some notes:
 
 ## Build your Guide!
 
-[[File:thywill.png]]
+![Thywill](https://github.com/subjectsplus/SubjectsPlus/assets/3627120/d11c1d1d-867e-4f45-96ed-fa7fe1d38db8)
+
 
 Once you have saved your metadata, you should see a pinkish message bar along the top.  Click the "Add Content To Your New Guide" link to continue.  You will be taken to the Guide Creation screen, which will look something like this:
 
-[[File:guide-creation-splash.png]]
+![Guide-creation-splash](https://github.com/subjectsplus/SubjectsPlus/assets/3627120/415a5a5b-03a3-4a80-9ab2-fefc31027406)
+
 
 1.  This shows the title of the guide you are working on.
 
@@ -115,7 +119,8 @@ Once you have saved your metadata, you should see a pinkish message bar along th
 
 You don't necessarily have to follow these steps, but you might want to start by selecting the Layouts flyout:
 
-[[File:layouts.png]]
+![Layouts](https://github.com/subjectsplus/SubjectsPlus/assets/3627120/316b1053-91a8-46be-ad64-bf18105f1a26)
+
 
 By default, a new guide starts with a three equal columns layout; you can change it to one of the other layouts by clicking on the different icons.  Note that if you have a guide full of content and switch from a 3 column to a 2 column layout, the "removed" column will put the boxes into one of the remaining columns.  '''Add New Section''' allows you to create more complicated layouts--for instance, start with a one column layout, then move to a three column layout, then back to a two column one.
 
@@ -123,11 +128,12 @@ By default, a new guide starts with a three equal columns layout; you can change
 
 Now select the Boxes flyout:
 
-[[File:boxes.png]]
+![Boxes](https://github.com/subjectsplus/SubjectsPlus/assets/3627120/465890c7-412c-4683-a22d-e8eb94decc90)
 
 You will see that there are a number of box types.  For each box, you can either drag it onto one of the "Drop Here" spots in the main content area, or double-click it.  Once a box has been placed on the page, it will be in an editable mode.  Here's an example of the most common box, the Editable Box:
 
-[[File:box-on-page.png]]
+![Box-on-page](https://github.com/subjectsplus/SubjectsPlus/assets/3627120/07f78d6b-2329-41c9-b956-08b1c47e6ec2)
+
 
 Let me explain what's happening on this screen now, with the help of our numbered dots:
 
@@ -153,7 +159,7 @@ Let me explain what's happening on this screen now, with the help of our numbere
 
 CKeditor, as noted, is an open source piece of software that we include with SubjectsPlus.  We have selected a slightly minimal set of widgets, but your SubjectsPlus admin should be able to add more if anything is missing.  ([[Customizing CKEditor]])  I'd like to highlight a few more of the CKEditor widgets:
 
-[[File:ckeditor.png]]
+![Ckeditor](https://github.com/subjectsplus/SubjectsPlus/assets/3627120/4c9bb33b-28f5-4410-951b-4c42c605c3b5)
 
 1.  Image upload.  Be sure to both browse for your image on your desktop, and also to click the "upload" button.  It's sometimes not clear that you have successfully uploaded an image.  Hit OK and you should see your image on the page.  You can double-click on the image to edit the image options; these are helpful for aligning text to the right or left of an image, for example
 
@@ -179,11 +185,13 @@ Ugh, what?  Just don't mess with the stuff inside the double curly braces.  But 
 
 ### Step 3.  Edit some content after you have saved it
 
-[[File:alice.png]]
+![Alice](https://github.com/subjectsplus/SubjectsPlus/assets/3627120/f2f7f2df-d2b6-4567-86f8-2801a126ef4e)
+
 
 Here is a box I created about the Canadian short story writer Alice Munro, after it has been saved.  It is in the top spot of the middle layout column, and not in an editable state.  To edit, you will click the gear in the upper right.  This is what results:
 
-[[File:alice-flyout.png]]
+![Alice-flyout](https://github.com/subjectsplus/SubjectsPlus/assets/3627120/28f566ce-aaa9-4b9a-9bfe-882b4e7e7deb)
+
 
 Note that it is now editable, with the familiar CKEditor view, and there is a box flyout with some additional settings.  Which I will now run through.
 
@@ -198,11 +206,12 @@ Note that it is now editable, with the familiar CKEditor view, and there is a bo
 
 ### Step 4. Find some content in another guide, and add it to this guide
 
-[[File:find-boxes-flyout.png]]
+![Find-boxes-flyout](https://github.com/subjectsplus/SubjectsPlus/assets/3627120/e9b17a30-1642-4b64-81c1-5f23fff05dce)
+
 
 Use the Find Boxes flyout to find content.  You can either select an existing guide to see all the content boxes on it, or search.  Here's what it looks like if I search for "Alice"
 
-[[File:find-alice.png]]
+![Find-alice](https://github.com/subjectsplus/SubjectsPlus/assets/3627120/c3d59775-da5d-46a5-ac24-a4a8c100ee87)
 
 There is only one result, and it's the Alice Munro box that I just created.  If I had searched for, say, "Databases," perhaps I would have had many options to choose from.  Anyway, you have two options with the results of a browse or search box:
 
@@ -211,25 +220,26 @@ There is only one result, and it's the Alice Munro box that I just created.  If 
 
 When I click the link button, it will drop a box on the page like this:
 
-[[File:alice-linked.png]]
+![Alice-linked](https://github.com/subjectsplus/SubjectsPlus/assets/3627120/b3981122-7016-4fba-9938-0ec58527d5cc)
 
 Note that I can change the title if I like.  Here I have changed it slightly.  Note the linky icon:
 
-[[File:alice-linked2.png]]
+![Alice-linked2](https://github.com/subjectsplus/SubjectsPlus/assets/3627120/49c8b4ec-6e39-436e-a36f-64ea8efa8ac7)
 
 If I click the gear icon to edit it, I see the following, which tells you where the original resides:
 
-[[File:alice-linked3.png]]
+![Alice-linked3](https://github.com/subjectsplus/SubjectsPlus/assets/3627120/b6f07871-8553-467f-bf66-ecc852d36c87)
+
 
 ### Step 5.  Create a Custom List
 
 Creating a list of records, especially databases, is a common task.  Custom List is meant to make this process as easy as possible.  Here you can see I have search for "Canad" to find all things Canadian.  A rather sorry result set, but two items:
 
-[[File:customlist.png]]
+![Customlist](https://github.com/subjectsplus/SubjectsPlus/assets/3627120/63dd6504-aed2-45b9-ba18-6f695b5a39bc)
 
 I can then click the plus sign to add them to a list
 
-[[File:customlist2.png]]
+![Customlist2](https://github.com/subjectsplus/SubjectsPlus/assets/3627120/73fa2d3f-ab36-424a-afd3-ee947d3e1441)
 
 Note that I have ticked icons for Canadian Living (which will show any icons associated with this record, like a lock for restricted), and both Description and Note for Statistics Canada (which will show both of them).  You can do different searches to add to your list, you can drag and drop the items within your list, and when you are ready you can click "Create List Box."  This will drop a new box on your page with the tokenized version of this list.  Again, save it to make it look normal.
 
@@ -241,19 +251,21 @@ As noted in Step 2 above, you can add tabs to your guide.  There you can create 
 * Organize your tabs (helpful when you have a lot of tabs and it is difficult to arrange them in the tabs area at the top of the page)
 * Create a new guide based on a tab's content--see below
 
-[[File:tab-flyout.png]]
+![Tab-flyout](https://github.com/subjectsplus/SubjectsPlus/assets/3627120/4b261a7b-9d1e-4b8e-9b64-d90ecab8b323)
+
 
 Here, you can start a new guide by grabbing the contents of selected tabs--as many or as few as you want.  Click "Create New Guide" when you are ready, and you will be taken to the Metadata screen for a new guide.  Once you fill out the metadata, and go to the Guide Creation page, you will see that the content of your selected tabs has been copied over to the new guide.
 
 ### Sidebar:  Analytics Flyout
 
-[[File:analytics-flyout.png]]
+![Analytics-flyout](https://github.com/subjectsplus/SubjectsPlus/assets/3627120/a5e7aa50-75d5-4858-99cb-d9a29174961f)
+
 
 The Analytics area is a bit barebones right now, but it will tell you how many hits your guide has gotten, and how many hits each of its tabs has gotten (if it has tabs).  We hope to flesh it out more in the next release.
 
 ### Sidebar:  My Guides
 
-[[File:myguides-flyout.png]]
+![Myguides-flyout](https://github.com/subjectsplus/SubjectsPlus/assets/3627120/9f9b2070-fc95-484e-a999-14988052dc00)
 
 My Guides will give you a quick way to hop over to another of your guides.  Be sure to save your current guide before you move on!
 
@@ -261,7 +273,8 @@ My Guides will give you a quick way to hop over to another of your guides.  Be s
 
 Whenever you want to see how your guide looks on your live website, you can click the eye in the upper right corner
 
-[[File:guide-nav-icons.png]]
+![Guide-nav-icons](https://github.com/subjectsplus/SubjectsPlus/assets/3627120/a66fb149-a08f-4e2b-9df9-3892ffc5dc74)
+
 
 If you guide is ready to be public, click the gear and in the Metadata screen set the visibility to public.  Your guide should now show up in public listings of your guides.  You can still share a draft guide with others by pointing them to the public URL.
 
