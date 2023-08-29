@@ -14,6 +14,7 @@ Find out more about the latest version of SubjectsPlus 4!  Released July 2020.
 * [[SP 4.5 Release Notes]]
 
 ## Getting Started with SubjectsPlus 4.x
+
 * [[Requirements]]  -- Read this, it's important.  Many problems you could encounter are due to your environment not matching the requirements
 * [[Installation/Upgrade 4.x]]
 * [[Internationalization 4.x]]
