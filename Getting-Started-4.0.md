@@ -1,6 +1,6 @@
-==Public vs. Admin Views==
+# Public vs. Admin Views
 
-===Public View===
+## Public View
 
 The public view, obviously, is what the public sees.  Your local webmaster-type should be able to customize it however you want.  Minimally, they might change the header to match your institution's header, but really, the can make it look however you want if you bug them enough.  If you go to the root of your SubjectsPlus installation (by default something like www.yourlibrary.edu/sp/index.php) you will see a listing of the public pages are available "out of the box."  I list them here for your delectation:
 
@@ -13,15 +13,13 @@ The public view, obviously, is what the public sees.  Your local webmaster-type 
 
 Information about customizing the front end may be found at [[customization 4.0]]
 
-===Admin View===
+## Admin View
 
 Here's a video to whet your whistle:
 
-<youtube>fabGsydkZXE</youtube>
+[SP4 Admin Interface Overview 2016](https://www.youtube.com/watch?v=fabGsydkZXE)
 
-''Introduction to the Admin Interface''
-
-====Global Navigation====
+### Global Navigation
 This is what the navigation bar looks like:
 
 ![Global_nav](https://github.com/subjectsplus/SubjectsPlus/assets/3627120/fc142bae-4826-43dc-b740-6f0861a685b2)
@@ -38,6 +36,6 @@ This is where library staff create the content that is then displayed through th
 * Admin -- secret admin stuff, including managing users and permissions; adding new departments, sources and FAQ collections; configuring the overall site
 * Search -- If you are in one of the tabs, it will autosearch the contents of that tab; otherwise, it will take you to search results across all content.
 
-====Splash Page====
+### Splash Page
 
 This page will give you some links to change personal options for SP, quick access to some common functions, change the background of your personal admin interface, and give a list of your recent activity
