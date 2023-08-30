@@ -14,6 +14,10 @@ This is the box you will probably use the most.  It allows you to enter a mix of
 | ------------------------ | ------------------------- |
 | alice-ck.png             | alice-public.png          |
 
+
+
+
+
 {|
 !Editable Box--Back End
 !Editable Box--Front End
