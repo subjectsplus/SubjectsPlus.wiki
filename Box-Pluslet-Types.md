@@ -12,7 +12,8 @@ This is the box you will probably use the most.  It allows you to enter a mix of
 
 | Editable Box -- Back End | Editable Box -- Front End |
 | ------------------------ | ------------------------- |
-| alice-ck.png             | alice-public.png          |
+| ![Alice-ck](https://github.com/subjectsplus/SubjectsPlus/assets/3627120/faeebbfe-5df9-4735-bc39-ce6676a0b548) |      
+![Alice-public](https://github.com/subjectsplus/SubjectsPlus/assets/3627120/68e0f4ff-6da2-4a44-ab74-19e1ed6f9065) |
 
 
 
