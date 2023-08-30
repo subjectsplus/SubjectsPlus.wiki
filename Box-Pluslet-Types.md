@@ -19,28 +19,17 @@ This is the box you will probably use the most.  It allows you to enter a mix of
 ![Alice-public](https://github.com/subjectsplus/SubjectsPlus/assets/3627120/68e0f4ff-6da2-4a44-ab74-19e1ed6f9065)
 
 
-
-
-
-{|
-!Editable Box--Back End
-!Editable Box--Front End
-|-
-|[[File:alice-ck.png|Editable Box--Back End]]
-|[[File:alice-public.png|Editable Box--Front End]]
-|}
-
 ## Heading 
 
 This is a minimal box--just a title field.  Your webmaster can style this heading however they like.  You can also achieve the same sort of thing with an Editable Box by selecting "hide body text" in the box flyout.
 
 **Heading Box--Back End**
 
-heading-ck.png
+![Heading-ck](https://github.com/subjectsplus/SubjectsPlus/assets/3627120/e336aa01-e250-48b8-a600-509520393a4e)
 
 **Heading Box--Front End**
 
-heading-public.png
+![Heading-public](https://github.com/subjectsplus/SubjectsPlus/assets/3627120/fcd463cd-76b1-4510-bbc9-dea6df4a0a2c)
 
 
 ## Image Card
@@ -49,11 +38,11 @@ This allows you to create a fancy card where an image is front and center.  Of c
 
 **Image Card--Back End**
 
-heading-ck.png
+![Imagecard-ck](https://github.com/subjectsplus/SubjectsPlus/assets/3627120/b4094174-eb67-4fad-a633-e42f34a6573c)
 
 **Image Card--Front End**
 
-heading-public.png
+![Imagecard-public](https://github.com/subjectsplus/SubjectsPlus/assets/3627120/9f498944-d108-4095-9cd4-789183f62f90)
 
 
 ## RSS  
@@ -62,11 +51,11 @@ You can use this box to pull in an RSS feed, for instance, the latest news from 
 
 **RSS Box--Back End**
 
-heading-ck.png
+![Rss-ck](https://github.com/subjectsplus/SubjectsPlus/assets/3627120/de1eacca-37f6-4421-81ea-2741a003021a)
 
 **RSS Box--Front End**
 
-heading-public.png
+![Rss-public](https://github.com/subjectsplus/SubjectsPlus/assets/3627120/3352a1aa-d09d-42a5-b7a9-40e15e35f44b)
 
 
 ## Social Media
@@ -75,7 +64,8 @@ This allows you to create a box with links to social media accounts.  This infor
 
 **Social Media Box--Back End**
 
-heading-ck.png
+![Social-ck](https://github.com/subjectsplus/SubjectsPlus/assets/3627120/13311cca-dc2c-447a-9f8a-f5c3ebaeb7a7)
+
 
 **Social Media Box--Front End**
 
