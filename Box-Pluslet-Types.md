@@ -118,17 +118,17 @@ There are chat-with-a-librarian boxes available if your library uses either [htt
 
 This requires some initial behind-the-scenes setup:
 
-# Identify your [http://docs.libraryh3lp.com/index.html jid and src]
-# Add the jid and src to /control/includes/config.php
-# Make sure the Chat pluslet is turned on.
+- Identify your [http://docs.libraryh3lp.com/index.html jid and src]
+- Add the jid and src to /control/includes/config.php
+- Make sure the Chat pluslet is turned on.
 
 ### QuestionPoint
 
 This requires some initial behind-the-scenes setup:
 
-# Identify your institution ID.  You can do this by looking in the top right corner of [http://www.questionpoint.org/crs/servlet/org.oclc.home.BuildPage?showauthorize&language1 your dashboard] after logging in.
-# Add the institution ID to /control/includes/config.php
-# Make sure the QP pluslet is turned on.
+- Identify your institution ID.  You can do this by looking in the top right corner of [http://www.questionpoint.org/crs/servlet/org.oclc.home.BuildPage?showauthorize&language1 your dashboard] after logging in.
+- Add the institution ID to /control/includes/config.php
+- Make sure the QP pluslet is turned on.
 
 Once it is set up, you can add chat boxes to your guides.  You can choose which language and color displays to your user.
 
