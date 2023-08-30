@@ -112,15 +112,15 @@ You can use this to create a table of contents box.  Note that you should probab
 
 ## Chat boxes
 
-There are chat-with-a-librarian boxes available if your library uses either [https://libraryh3lp.com/ libraryh3lp] or [http://questionpoint.org/ Questionpoint] software.
+There are chat-with-a-librarian boxes available if your library uses either [libraryh3lp](https://libraryh3lp.com/) or [Questionpoint](http://questionpoint.org/) software.
 
 ### libraryh3lp
 
 This requires some initial behind-the-scenes setup:
 
-- Identify your [http://docs.libraryh3lp.com/index.html jid and src]
-- Add the jid and src to /control/includes/config.php
-- Make sure the Chat pluslet is turned on.
+1. Identify your [http://docs.libraryh3lp.com/index.html jid and src]
+2. Add the jid and src to /control/includes/config.php
+3. Make sure the Chat pluslet is turned on.
 
 ### QuestionPoint
 
