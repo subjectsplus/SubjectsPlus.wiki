@@ -10,6 +10,10 @@ The examples below are all shown in the default, rather grey theme that ships wi
 
 This is the box you will probably use the most.  It allows you to enter a mix of text and links and images, much like in Microsoft Word.  This is what we used in Steps 2.2 and 2.3 of [[Using the Guides Tab]]
 
+| Editable Box -- Back End | Editable Box -- Front End |
+| ------------------------ | ------------------------- |
+| alice-ck.png             | alice-public.png          |
+
 {|
 !Editable Box--Back End
 !Editable Box--Front End
