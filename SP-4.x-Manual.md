@@ -18,3 +18,7 @@ Coming soon.  For now, visit the old-fashioned wiki:  [Ye Olde SP Wiki](http://s
 * [[Using the API]]
 * [[Database Documentation]]
 * [[Troubleshooting 4.0]]
+
+## The Embalmed Ones
+
+* [[SP In the News]]
