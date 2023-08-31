@@ -2,7 +2,7 @@ Below are just notes for content to add to this page :)
 
 ## Back End
 
-We strongly discourage editing the look and feel of the back end, i.e., /control/ .  However, we encourage you to write [[Creating_Custom_Pluslets|custom pluslets]]!
+We strongly discourage editing the look and feel of the back end, i.e., /control/ .  However, we encourage you to write [[Creating Custom Pluslets]]!
 
 ### Rearranging the order of Boxes in the Guide Creation screen
 
