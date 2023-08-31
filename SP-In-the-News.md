@@ -58,50 +58,51 @@ Code4Lib Journal, ISSN 1940-5758, 03/2008, Issue 2
 ## Web Pages/Sites/Blogs 
 
 
-[http://www.eifl.net/subjectsplus-guided-search-bringing-e-resources-an SubjectsPlus: Guided search bringing e-resources and library users together] [2011- ]
+[http://www.eifl.net/subjectsplus-guided-search-bringing-e-resources-an] (SubjectsPlus: Guided search bringing e-resources and library users together) [2011- ]
 EIFL
 
-[http://theubiquitouslibrarian.typepad.com/the_ubiquitous_librarian/2008/04/student-reviews.html Student Reviews of LibGuides & SubjectsPlus] [2008]
+[http://theubiquitouslibrarian.typepad.com/the_ubiquitous_librarian/2008/04/student-reviews.html] (Student Reviews of LibGuides & SubjectsPlus) [2008]
 
+[text](http)
 ## Slideshows 
 
 "Leveraging Open Source Library Guides: Integrating Koha and SubjectsPlus" (2018)
 Myka Kennedy Stephens
-[https://www.slideshare.net/MykaKS/leveraging-open-source-library-guides-integrating-koha-and-subjectsplus]
+[[https://www.slideshare.net/MykaKS/leveraging-open-source-library-guides-integrating-koha-and-subjectsplus]]
 
 "Free and Open Source Tools"
 Nicole Engard
-[http://www.slideshare.net/nengard/open-source-tools-for-libraries]
+[[http://www.slideshare.net/nengard/open-source-tools-for-libraries]]
 
 "Supporting Open Access Through Open Source Software"
 Amos Kujenga
-[http://www.slideshare.net/akujenga/supporting-open-access-through-open-source-software]
+[[http://www.slideshare.net/akujenga/supporting-open-access-through-open-source-software]]
 
 "Roads? Where We're Going, We Don't Need Roads: Paving Your Own Path with Open Source Library Guides" (2015)
 Alyssa Valenti Raritan Valley Community College
 Romel Espinel, Stevens Institute of Technology 
-[https://docs.google.com/presentation/d/1Ldr0Kn2qp5_SKsi72UB2wYpYj1jJNVbuZnp6QxqF8R0/edit#slide=id.g5cced2181_2_25]
+[[https://docs.google.com/presentation/d/1Ldr0Kn2qp5_SKsi72UB2wYpYj1jJNVbuZnp6QxqF8R0/edit#slide=id.g5cced2181_2_25]]
 
 ## Case Studies 
 
 Implementation of SubjectsPlus at Zaman University, Cambodia.  EIFL-FOSS Case Study.  ZUSPIT Project Team and EIFL-FOSS.
-[http://www.eifl.net/system/files/resources/201409/eifl-fosscasestudyimplementation_of_subjectsplus_at_zaman_university_cambodia_1.pdf]
+[[http://www.eifl.net/system/files/resources/201409/eifl-fosscasestudyimplementation_of_subjectsplus_at_zaman_university_cambodia_1.pdf]]
 
 ## Presentations 
 
 "Leveraging Open Source Library Guides: Integrating Koha and SubjectsPlus" (KohaCon 2018)
 Myka Kennedy Stephens
-[http://mission-information.org/?p=123]
+[[http://mission-information.org/?p=123]]
 
 SubjectsPlus: A Research Guide Migration Project
 Melissa Prescott [2013]
-[https://www.mnpals.org/system/files/SubjectsPlusREFWorkdayApril2013.pdf]
+[[https://www.mnpals.org/system/files/SubjectsPlusREFWorkdayApril2013.pdf]]
 
 SubjectsPlus: EIFL General Assembly 2011 Presentation 
 Amos Kujenga
-[http://adlsn.org/subjectsplus-eifl-general-assembly-2011-presentation-part-i/]
+[[http://adlsn.org/subjectsplus-eifl-general-assembly-2011-presentation-part-i/]]
 
 Implementation of SubjectsPlus  in the AUCA Library
 Safia Rafikova
-[http://www.amicalnet.org/system/files/2013-06-13_Rafikova_Implementation-of-SubjectsPlus-in-the-AUCA-Library.ppt]
+[[http://www.amicalnet.org/system/files/2013-06-13_Rafikova_Implementation-of-SubjectsPlus-in-the-AUCA-Library.ppt]]
 
