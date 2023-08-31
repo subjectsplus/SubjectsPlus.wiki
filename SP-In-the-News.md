@@ -12,18 +12,18 @@ Nichols Hess, A., & Hristova, M. (2016). To search or to browse: How users navig
 
 Patel, K. J., Prakash, K., & Chhatwani, C. (2017). From pathfinders to course guides: old wine  in  new  bottle.  In  Umeshreddy  Kacherki,  P  Vishakhi,  Sandeep  Kumar  Pathak,  Sainul Abideen, & Siladitya Jana (Eds.), Proceedings  of National  Conference  on  Library Innovations for Excellence  2017(pp. 219–225). IISER Pune, India: Today & Tomorrow’s Printers and Publishers.
 
-Hristova, Mariela. "Library Widget for Moodle."  Code4Lib Journal, Issue 19.  [http://journal.code4lib.org/articles/7922]  -- Discusses LMS integration with SubjectsPlus.
+Hristova, Mariela. "Library Widget for Moodle."  Code4Lib Journal, Issue 19.  [[http://journal.code4lib.org/articles/7922]]  -- Discusses LMS integration with SubjectsPlus.
 
 Laura Kuo, Ron Gilmour, and Paul Dickson. “Bringing in the Experts: Library Research Guide Usability Testing in a Computer Science Class.” Evidence Based Library and Information Practice 8(4): 43-59. 2013.
 
 "Création d'un site Internet à l'aide du logiciel libre SubjectsPlus (Creating a Website Using the Open Source Software SubjectsPlus)"
 Reviewed by Jonathan Laporte, Diane St. Aubin.  ''Journal of the Canadian Health Libraries Association'' 34-2  [August 2013]
-[http://pubs.chla-absc.ca/doi/pdf/10.5596/jchla3402 Link to Issue (.pdf)]
+[[http://pubs.chla-absc.ca/doi/pdf/10.5596/jchla3402]] (.pdf)
 
 "Research Guide Technologies"
 by Meredith Farkas
 ACRL Instruction Section, Tips & Trends [Spring 2012]
-[http://www.ala.org/acrl/sites/ala.org.acrl/files/content/aboutacrl/directoryofleadership/sections/is/iswebsite/projpubs/tipsandtrends/2012spring.pdf]
+[[http://www.ala.org/acrl/sites/ala.org.acrl/files/content/aboutacrl/directoryofleadership/sections/is/iswebsite/projpubs/tipsandtrends/2012spring.pdf]]
 
 "SubjectsPlus:  Put it all Together"
 by Jianrong Wang
@@ -38,7 +38,7 @@ Vol 1, 2011
 "Subject Guides & More: Creatively Transforming an Open Source Management System"	
 by Gemma Blackburn and Mary Walker
 Code4Lib Journal, ISSN 1940-5758, 12/2010, Issue 12 
-[[http://journal.code4lib.org/articles/4161 Link to article]]
+[[http://journal.code4lib.org/articles/4161]]
 
 "So We're Publishers Now?"
 by Donna F. Ekart
