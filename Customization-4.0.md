@@ -70,9 +70,9 @@ Version 5 will have more robust theming, but for version 4.x you should:
 
 We noticed that some SP sites were using one of their guides as the splash page for their SubjectsPlus site, so we tried to make this easier to do.  The steps are as follows:
 
-# Create a guide and lay it out with the content you want to appear on your splash page.  We have created some [[Box/Pluslet_Types#Layout_Boxes|Layout Boxes]] to make this easier
-# Go to Admin > Config Site
-# Put in the short form of your splash guide into the appropriate box:
+* Create a guide and lay it out with the content you want to appear on your splash page.  We have created some [[Box/Pluslet_Types#Layout_Boxes|Layout Boxes]] to make this easier
+* Go to Admin > Config Site
+* Put in the short form of your splash guide into the appropriate box:
 
 ![Indexsplash](https://github.com/subjectsplus/SubjectsPlus/assets/3627120/10a12486-0555-4819-b72d-1a571aaa1c2f)
 
