@@ -1,3 +1,43 @@
+## 10-03-23
+
+**Changes**
+
+- Databases by Subject
+-- AG Grid Tables for managing databases associated with subject guides
+-- order by alpha
+
+- Guide Collections
+-- AG Grid tables for managing subject guides associated with collections
+-- Includes drag and drop
+-- sort order
+
+- Library Chat Pluslet
+- Primo Search Pluslet
+- Dashboard Changes List
+- Backend Navigation Translations
+- Backend Navigation UI Updates
+- Dashboard UI Updates
+
+
+**Going Forward**
+- FAQ Management screens
+- Guide Collection Public View
+- Primo and Library Chat Config values
+
+**Screenshots**
+<img width="1184" alt="Screenshot 2023-10-03 at 2 07 54 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/9dab7dab-058d-4c55-930e-b7de95c72d90">
+<img width="1162" alt="Screenshot 2023-10-03 at 2 08 10 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/f327c2b4-e663-48a3-a978-6b9b5c419fa3">
+<img width="1165" alt="Screenshot 2023-10-03 at 2 34 21 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/fecb2a79-3383-40df-b9f9-5540085f00c3">
+<img width="1167" alt="Screenshot 2023-10-03 at 2 35 13 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/a37ba5cb-3981-4e61-a717-8ead234919c7">
+<img width="1162" alt="Screenshot 2023-10-03 at 2 35 45 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/87b782a7-4853-4458-9092-9f356a6a19d9">
+<img width="1165" alt="Screenshot 2023-10-03 at 3 33 50 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/1af8e4ab-1896-4be1-babe-8b43b23efbf6">
+<img width="1156" alt="Screenshot 2023-10-03 at 3 34 11 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/a179518d-7d01-47da-a282-7e94a55e3793">
+<img width="1183" alt="Screenshot 2023-10-03 at 4 00 42 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/3899d250-90c9-40e2-a8e4-00ca616a1dcb">
+<img width="1185" alt="Screenshot 2023-10-03 at 4 25 58 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/84dd114b-567c-48dd-8b26-9dc8ff8e619d">
+<img width="1183" alt="Screenshot 2023-10-03 at 4 26 16 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/234327f8-c2f1-4af7-b0d9-713fd7b03907">
+
+
+
 ## 07-20-23
 
 **Changes**
