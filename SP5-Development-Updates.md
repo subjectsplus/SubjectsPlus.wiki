@@ -1,3 +1,50 @@
+## 10-11-23
+
+**Changes**
+- Resources Backend Index page performance optimized 
+  -- Uses symfony JsonSerializable library instead of Serializer Interface
+- Guide Collection frontend interface
+- Database Migrations for config and config_category tables
+  -- Uses unique key field
+  -- Version20231005013647.php 
+  -- Version20231005020221.php
+  -- Version20231005020225.php 
+  -- Version20231005020229.php 
+- Database migrations for Subject and Collection shortform fields
+  -- replace underscores with dashes and replace empty fields with lowercase title with dashes
+  -- Version20231011201121CollectionEmptyShortform.php
+  -- Version20231011200209SubjectShortform.php
+  -- Version20231011195123CollectionUnderscore.php  
+- Styles for Backend Resources section, Lite CKEditor, React
+  -- New guide metadata screen flash message.	
+  -- Markup/CSS for Resources by Subject page, including React components	
+  -- Markup/CSS for Resources Index page, including React components. Remove old files.	
+  -- Update Resource show screen
+  -- Updates to Resource form, flash messages and translations
+  -- Update New Resource form to use "lite" CKEditor config
+  -- Set up a new CKEditor config without the Insert Media and Insert Resource plugins.
+  -- CSS background pattern for backend light/dark mode
+  -- Markup/CSS updates to Recent Activity panel (chchchanges), translations
+
+**Going Forward**
+- Thumbnails for Guides
+- Performance Improvements
+- Remove format tag in resource
+- Fix Display in AG Grid Resources by Subject 
+- Styles for Guides, Guide Collections, Media Manager, FAQs
+- FAQs management and public screens
+
+**Screenshots**
+<img width="1020" alt="Screenshot 2023-10-11 at 1 58 55 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/8c81394b-e3ee-4da4-9053-c9e0217b870d">
+<img width="1070" alt="Screenshot 2023-10-11 at 2 22 56 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/48140900-067e-4f95-8ff7-6e66266585bb">
+<img width="1045" alt="Screenshot 2023-10-11 at 2 23 08 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/434feeeb-fa53-4faf-88fb-13ca26144ff6">
+<img width="1044" alt="Screenshot 2023-10-11 at 3 20 33 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/56907d4c-1275-4e0c-936d-84ec514c6a2e">
+<img width="1193" alt="Screenshot 2023-10-11 at 3 21 02 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/35b3e3dd-b4a5-4371-89bf-fb436df0d343">
+<img width="1177" alt="Screenshot 2023-10-11 at 3 23 39 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/8a4495ca-a2e5-4af1-8645-eb95d839bb82">
+<img width="1217" alt="Screenshot 2023-10-11 at 3 23 53 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/c3b5e72d-92e3-430a-b031-1c24a36e8408">
+
+
+
 ## 10-03-23
 
 **Changes**
