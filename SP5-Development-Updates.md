@@ -15,9 +15,9 @@
 - GuideCollection backend page performance optimization
 create filterSubjectsUsedInCollection to prevent duplication of the guide collection used
 - Migrate ptags to roles - used for ACL
-  - - Version20231017181109PtagFilter
-  - - Version20231017191515SetRolesFromPtags
-  - - Version20231017221106SetRoleUser
+  - Version20231017181109PtagFilter
+  - Version20231017191515SetRolesFromPtags
+  - Version20231017221106SetRoleUser
 
 **Going Forward**
 - Guide Thumbnail
