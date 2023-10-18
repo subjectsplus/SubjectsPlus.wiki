@@ -1,3 +1,44 @@
+## 10-18-23
+
+**Changes**
+- Markup/CSS for Media Upload Edit/Show, including translations 
+- Markup/CSS for Media Manager, including React styles, translations  
+- Markup/CSS for FAQs landing page, remove placeholders for layout
+- Markup/CSS for Primo Search pluslet backend/frontend  
+- Pluslet boxes listed in alpha order in guide builder
+- Markup/CSS for Research Guides backend including React styles, remove old guide index files used for layout
+- Markup/CSS for New Guide form, Edit/Show screens, including translations
+- Guides backend page performance optimization (already merged last week)
+- Resources backend page performance optimization
+- Users backend page performance optimization
+- Collection backend page performance optimization
+- GuideCollection backend page performance optimization
+create filterSubjectsUsedInCollection to prevent duplication of the guide collection used
+- Migrate ptags to roles - used for ACL
+  -- Version20231017181109PtagFilter
+  -- Version20231017191515SetRolesFromPtags
+  -- Version20231017221106SetRoleUser
+
+**Going Forward**
+- Guide Thumbnail
+- FAQ Performance Optimization
+- FAQ Management List
+- Department Frontend Performance Optimization
+- Database by Subject AG Grid Display
+- Styles for All Admin Screens
+- Styles for Frontend Screens
+- Auth ACL
+
+**Screenshots**
+<img width="1333" alt="Screenshot 2023-10-18 at 2 10 42 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/92a4b48a-ebd3-4621-8361-310ef953212c">
+<img width="1344" alt="Screenshot 2023-10-18 at 2 11 35 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/28cf13b8-ac8e-499f-84c3-410752323287">
+<img width="1359" alt="Screenshot 2023-10-18 at 2 12 22 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/2d9fb434-ef08-44ab-9c7d-d59e7eedb3a9">
+<img width="1376" alt="Screenshot 2023-10-18 at 2 14 10 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/5d02a31c-ff7c-485e-baef-6ea89ff24604">
+<img width="1366" alt="Screenshot 2023-10-18 at 2 15 11 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/3f515b67-f610-4c62-8627-2156821e1479">
+<img width="1328" alt="Screenshot 2023-10-18 at 2 26 05 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/d3903ad0-dff9-44c7-b414-cfc89f8f13d8">
+
+
+
 ## 10-11-23
 
 **Changes**
