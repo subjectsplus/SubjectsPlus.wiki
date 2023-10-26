@@ -1,3 +1,46 @@
+## 10-26-23
+
+**Changes**
+- Subject Thumbnail on both backend and frontend
+- Performmance improvements
+- Markup/CSS for New/Edit/Delete Guide Collection, including translations, React components and Flash messages
+- Markup/CSS for Guide Collections including React components and translations
+- Markup/CSS for Departments, New/Edit/Show Department including React components and translations
+- Markup/CSS for User Types index, new/edit form, show, translations
+- Markup/CSS for App Config index 
+- Markup/CSS for Update Legacy Roles, translations
+- Markup/CSS for User Form, User AG Grid, User Show screens including React components, translations
+- CSS for PHP info page, translations
+- Roles
+- Role hierarchies 
+
+
+**Going Forward**
+- Roles in user screens
+- Role conditionals in twig templates
+- Hash user password in user form
+- Prompt user to reset password
+- Department frontend performance optimization
+- Frontend themes
+
+**Screenshots**
+
+<img width="1022" alt="Screenshot 2023-10-26 at 1 27 39 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/59a7573a-cc19-45ea-b1c5-8d72c7e68c14">
+<img width="988" alt="Screenshot 2023-10-26 at 1 28 01 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/aa116acc-08dc-4541-be1a-d54ab03e96a8">
+<img width="648" alt="Screenshot 2023-10-26 at 1 30 21 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/494dc5dd-0b4b-4c4a-9b2c-4a017ff07109">
+<img width="1007" alt="Screenshot 2023-10-26 at 1 31 54 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/27f4cb93-c8b6-4917-a293-03600cd0c159">
+<img width="996" alt="Screenshot 2023-10-26 at 1 45 56 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/edfebaf2-ab6f-474e-82db-6a17d891842b">
+<img width="1003" alt="Screenshot 2023-10-26 at 1 50 15 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/b4624fe2-2bc5-4526-9c23-dd36c60da3e0">
+<img width="1168" alt="Screenshot 2023-10-26 at 2 27 47 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/8ace39b1-f79e-44ca-bd6e-049d2299ad5b">
+<img width="1175" alt="Screenshot 2023-10-26 at 2 28 06 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/3bc14020-37f2-4aed-9178-017730b64c93">
+<img width="1158" alt="Screenshot 2023-10-26 at 2 28 26 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/fa9d0c82-3e4d-44ba-9192-c6bc5aa09b0e">
+<img width="1165" alt="Screenshot 2023-10-26 at 2 29 06 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/d52e4a9f-1360-4ccd-bea3-3aa63118354d">
+<img width="1158" alt="Screenshot 2023-10-26 at 2 29 30 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/1380116d-e87c-4113-bfbc-6769b9173403">
+<img width="1161" alt="Screenshot 2023-10-26 at 2 30 18 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/9b1fb1de-0475-400c-a6f2-4f60eb6f2c8b">
+<img width="1162" alt="Screenshot 2023-10-26 at 2 30 45 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/8bd1f4fc-88c0-44a3-8688-5cd7d4f2792b">
+<img width="1167" alt="Screenshot 2023-10-26 at 2 30 56 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/4abe23a2-59d8-467c-820e-18f317f2b1b5">
+<img width="1171" alt="Screenshot 2023-10-26 at 2 31 16 PM" src="https://github.com/subjectsplus/SubjectsPlus/assets/10423452/e36d68f9-b3de-41ef-b910-7b118383db82">
+
 ## 10-18-23
 
 **Changes**
