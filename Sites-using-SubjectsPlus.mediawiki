@@ -37,6 +37,7 @@
 * [http://library.wheatoncollege.edu/research/subjects/index.php Wheaton College]
 * [http://library.fis.uny.ac.id/sp Yogyakarta State University (UNY) (Indonesia)]
 * [http://library.zamanuniversity.edu.kh/sp/subjects/index.php Zaman University Library (Cambodia)]
+* [https://biblioguias.ucentral.cl/subjects/index.php Universidad Central de Chile (Chile)]
 
 If your site isn't listed, please create a login and add it!  Or send a message to the [http://groups.google.com/group/subjectsplus Google Group].
 
