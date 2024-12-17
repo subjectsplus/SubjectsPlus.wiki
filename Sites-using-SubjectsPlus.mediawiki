@@ -8,6 +8,7 @@
 * [http://lib.tsu.ru/sp/subjects/ Tomsk State University (Russia)]
 * [http://subsplus.trnty.edu/subsplus/subjects/ Trinity Christian College]
 * [http://guiastematicas.uchile.cl/subjects/guide.php?subject=uchile Universidad de Chile (Chile)]
+* [https://biblioguias.ucentral.cl/subjects/index.php Universidad Central de Chile (Chile)]
 * [http://subjectplus-uniquindio.metabiblioteca.com.co/subjects/ Universidad del Quindío (Colombia)]
 * [http://bcn.uprrp.edu/SubjectsPlus/subjects/BCN_Guide.php  Centro de Información y Tecnología, Fac. Ciencias Naturales, RRP, Universidad de Puerto Rico] ([http://bcn.uprrp.edu/subjectsplus20_guias_20160519/subjects/ Journal Titles], [http://bcn.uprrp.edu/bases_de_datos/subjects/databases.php Databases], [http://bcn.uprrp.edu/SubjectsPlus20_tesis/subjects/databases.php Theses & Dissertations], [http://bcn.uprrp.edu/subjectsplus20_guias_20160519/subjects/ Thematic Guides])
 * [http://guias-tematicas.unavarra.es/sp/subjects/index.php Universidad Pública de Navarra (Spain)]
@@ -17,11 +18,6 @@
 * [http://vodici.pef.uni-lj.si/ University of Ljubljana - Faculty of Education Library]
 * [http://sp.library.miami.edu/subjects/ University of Miami]
 * [http://spmed.library.miami.edu/subjects/ University of Miami - Medical Campus]
-
-
-* [http://library.fis.uny.ac.id/sp Yogyakarta State University (UNY) (Indonesia)]
-* [http://library.zamanuniversity.edu.kh/sp/subjects/index.php Zaman University Library (Cambodia)]
-* [https://biblioguias.ucentral.cl/subjects/index.php Universidad Central de Chile (Chile)]
 
 If your site isn't listed, please create a login and add it!  Or send a message to the [http://groups.google.com/group/subjectsplus Google Group].
 
@@ -98,3 +94,5 @@ If your site isn't listed, please create a login and add it!  Or send a message 
 * Wheaton College
 * Wheelock College
 * Wichita State University Libraries
+* Yogyakarta State University (UNY) (Indonesia)
+* Zaman University Library (Cambodia)
