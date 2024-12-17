@@ -7,22 +7,18 @@
 * [http://lib.pondiuni.edu.in/sp/subjects/ Pondicherry University Library (India)]
 * [http://lib.tsu.ru/sp/subjects/ Tomsk State University (Russia)]
 * [http://subsplus.trnty.edu/subsplus/subjects/ Trinity Christian College]
-
-* [http://library.uls.edu/subjects/guide.php?subject=home United Lutheran Seminary Library]
 * [http://guiastematicas.uchile.cl/subjects/guide.php?subject=uchile Universidad de Chile (Chile)]
-* [http://indexa.bbtk.ull.es/sp/subjects/databases.php Universidad de La Laguna (Spain)]
 * [http://subjectplus-uniquindio.metabiblioteca.com.co/subjects/ Universidad del Quindío (Colombia)]
 * [http://bcn.uprrp.edu/SubjectsPlus/subjects/BCN_Guide.php  Centro de Información y Tecnología, Fac. Ciencias Naturales, RRP, Universidad de Puerto Rico] ([http://bcn.uprrp.edu/subjectsplus20_guias_20160519/subjects/ Journal Titles], [http://bcn.uprrp.edu/bases_de_datos/subjects/databases.php Databases], [http://bcn.uprrp.edu/SubjectsPlus20_tesis/subjects/databases.php Theses & Dissertations], [http://bcn.uprrp.edu/subjectsplus20_guias_20160519/subjects/ Thematic Guides])
-* [http://sp.bugalicia.org/san/ Universidade de Santiago de Compostela (Spain)]
 * [http://guias-tematicas.unavarra.es/sp/subjects/index.php Universidad Pública de Navarra (Spain)]
-* [http://guide.library.uitm.edu.my/libguide/subjects/guide.php?subject=topic-research Universiti Teknologi MARA (Malaysia)]
+* [https://ptar.uitm.edu.my/libguides/subjects/index.php Universiti Teknologi MARA (Malaysia)]
 * [http://kit.ft.ugm.ac.id/sp/subjects/ Universitas Gadjah Mada, Perpustakaan Fakultas Teknik (Indonesia)]
 * [http://vodici.fdv.uni-lj.si University of Ljubljana - Central Social Sciences Library]
 * [http://vodici.pef.uni-lj.si/ University of Ljubljana - Faculty of Education Library]
 * [http://sp.library.miami.edu/subjects/ University of Miami]
 * [http://spmed.library.miami.edu/subjects/ University of Miami - Medical Campus]
-* [http://apps-bibl.si.unav.es/sp/subjects/index.php  University of Navarre (Spain)]
-* [http://library.wheatoncollege.edu/research/subjects/index.php Wheaton College]
+
+
 * [http://library.fis.uny.ac.id/sp Yogyakarta State University (UNY) (Indonesia)]
 * [http://library.zamanuniversity.edu.kh/sp/subjects/index.php Zaman University Library (Cambodia)]
 * [https://biblioguias.ucentral.cl/subjects/index.php Universidad Central de Chile (Chile)]
@@ -87,13 +83,18 @@ If your site isn't listed, please create a login and add it!  Or send a message 
 * Sotheby's Institute of Art Library, New York
 * Strathmore University Library (Kenya)
 * Truman State University
+* United Lutheran Seminary Library
 * Universidad Nacional Autónoma de México
+* Universidad de La Laguna (Spain)
+* Universidade de Santiago de Compostela (Spain)
 * University of California - Hastings College of the Law
 * University of Colorado-Boulder - William A Wise Law Library
+* University of Navarre (Spain)
 * University of North Texas Health Science Center
 * Université du Québec à Chicoutimi
 * Université du Québec à Montréal
 * University of Texas at Austin
 * University of Texas Health Science Center San Antonio
+* Wheaton College
 * Wheelock College
 * Wichita State University Libraries
