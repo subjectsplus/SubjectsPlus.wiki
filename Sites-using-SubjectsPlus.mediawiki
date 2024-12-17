@@ -1,17 +1,13 @@
 * [http://subjectsplus.aiias.edu/subjects/index.php Adventist International Institute of Advanced Studies (AIIAS) (Philippines)]
-* [https://subject.auca.kg/subjects/index.php American University of Central Asia (Kyrgyz Republic)]
-
-* [http://library.hsmc.edu.hk/subjectsplus/subjects/ Hang Seng Managment College (Hong Kong)]
 * [https://www.hksyu.edu.hk/lib/SubjectsPlus/subjects/ Hong Kong Shue Yan University]
 * [http://library.iima.ac.in/subjectguide.html Indian Institute of Management Ahmedabad]
 * [http://library.iitgn.ac.in/resourceguide Indian Institute of Technology Gandhinagar]
 * [http://www.isid.ac.in/~library/lib.htm Indian Statistical Institute (Delhi)]
-* [http://subjectguides.mills.edu/ Mills College]
 * [http://library.nitrkl.ac.in/libguide/subjects/index.php National Institute of Technology Rourkela (India)]
-* [http://library.nust.ac.zw/sp/subjects/ National University of Science and Technology (Zimbabwe)]
-* [http://guides.nekls.org/subjects/index.php Northeast Kansas Library System]
-* [http://research.library.oakland.edu/sp/subjects/ Oakland University] 
-* [http://www.oberlin-college-library.org/sp/subjects/databases.php Oberlin College] 
+
+
+
+
 * [http://library.ocom.edu/guides/subjects/ Oregon College of Oriental Medicine] 
 * [http://library.paulsmiths.edu/eresources/subjects/index.php Paul Smith's College]
 * [http://lib.pondiuni.edu.in/sp/subjects/ Pondicherry University Library (India)]
@@ -41,8 +37,9 @@
 
 If your site isn't listed, please create a login and add it!  Or send a message to the [http://groups.google.com/group/subjectsplus Google Group].
 
-==Thanks for the Memories!  Past SubjectsPlus sites, sob.==
+==Thanks for the Memories! Past SubjectsPlus sites.==
 
+* American University of Central Asia (Kyrgyz Republic)]
 * Anderson University
 * Botswana International University of Science & Technology
 * Cégep de Lévis-Lauzon
@@ -65,6 +62,7 @@ If your site isn't listed, please create a login and add it!  Or send a message 
 * Elmira College
 * Emmanuel College
 * Hamilton College
+* Hang Seng Management College (Hong Kong)
 * Henderson State University
 * Holland College
 * Inver Hills Community College
@@ -77,8 +75,12 @@ If your site isn't listed, please create a login and add it!  Or send a message 
 * Methodist University
 * Millsaps College
 * Muhlenberg College
+* National University of Science and Technology (Zimbabwe)
+* Northeast Kansas Library System
 * New England College of Optometry
 * New England Conservatory
+* Oberlin College 
+* Oakland University
 * Onondaga Community College
 * Raritan Valley Community College
 * St. Cloud State University
