@@ -4,18 +4,10 @@
 * [http://library.iitgn.ac.in/resourceguide Indian Institute of Technology Gandhinagar]
 * [http://www.isid.ac.in/~library/lib.htm Indian Statistical Institute (Delhi)]
 * [http://library.nitrkl.ac.in/libguide/subjects/index.php National Institute of Technology Rourkela (India)]
-
-
-
-
-* [http://library.ocom.edu/guides/subjects/ Oregon College of Oriental Medicine] 
-* [http://library.paulsmiths.edu/eresources/subjects/index.php Paul Smith's College]
 * [http://lib.pondiuni.edu.in/sp/subjects/ Pondicherry University Library (India)]
-* [http://southernrivercollege.wa.edu.au/subsplus/subjects/guide.php?subject=Home Southern River College (Australia)]
-* [http://www.library.strathmore.edu/guides/subjects/index.php Strathmore University Library (Kenya)]
 * [http://lib.tsu.ru/sp/subjects/ Tomsk State University (Russia)]
 * [http://subsplus.trnty.edu/subsplus/subjects/ Trinity Christian College]
-* [http://library.truman.edu/subsplus/subjects/ Truman State University]
+
 * [http://library.uls.edu/subjects/guide.php?subject=home United Lutheran Seminary Library]
 * [http://guiastematicas.uchile.cl/subjects/guide.php?subject=uchile Universidad de Chile (Chile)]
 * [http://indexa.bbtk.ull.es/sp/subjects/databases.php Universidad de La Laguna (Spain)]
@@ -82,7 +74,10 @@ If your site isn't listed, please create a login and add it!  Or send a message 
 * Oberlin College 
 * Oakland University
 * Onondaga Community College
+* Oregon College of Oriental Medicine
+* Paul Smith's College
 * Raritan Valley Community College
+* Southern River College (Australia)
 * St. Cloud State University
 * St. Mary's University College
 * St. Patrick's Seminary and University
@@ -90,6 +85,8 @@ If your site isn't listed, please create a login and add it!  Or send a message 
 * School of the Museum of Fine Arts, Boston
 * Sotheby's Institute of Art Library, London
 * Sotheby's Institute of Art Library, New York
+* Strathmore University Library (Kenya)
+* Truman State University
 * Universidad Nacional Autónoma de México
 * University of California - Hastings College of the Law
 * University of Colorado-Boulder - William A Wise Law Library
