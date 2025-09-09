@@ -4,6 +4,7 @@
 * [http://library.iitgn.ac.in/resourceguide Indian Institute of Technology Gandhinagar]
 * [http://www.isid.ac.in/~library/lib.htm Indian Statistical Institute (Delhi)]
 * [http://library.nitrkl.ac.in/libguide/subjects/index.php National Institute of Technology Rourkela (India)]
+* [https://libguides.jgu.edu.in/subjects/index.php O.P. Jindal Global University, Sonipat, Haryana, India]
 * [http://lib.pondiuni.edu.in/sp/subjects/ Pondicherry University Library (India)]
 * [http://lib.tsu.ru/sp/subjects/ Tomsk State University (Russia)]
 * [http://subsplus.trnty.edu/subsplus/subjects/ Trinity Christian College]
@@ -16,7 +17,7 @@
 * [http://kit.ft.ugm.ac.id/sp/subjects/ Universitas Gadjah Mada, Perpustakaan Fakultas Teknik (Indonesia)]
 * [http://vodici.fdv.uni-lj.si University of Ljubljana - Central Social Sciences Library]
 * [http://vodici.pef.uni-lj.si/ University of Ljubljana - Faculty of Education Library]
-* [http://sp.library.miami.edu/subjects/ University of Miami]
+* [https://guides.library.miami.edu University of Miami]
 * [http://spmed.library.miami.edu/subjects/ University of Miami - Medical Campus]
 
 If your site isn't listed, please create a login and add it!  Or send a message to the [http://groups.google.com/group/subjectsplus Google Group].
