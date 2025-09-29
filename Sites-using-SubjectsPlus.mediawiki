@@ -3,6 +3,7 @@
 * [http://library.iima.ac.in/subjectguide.html Indian Institute of Management Ahmedabad]
 * [http://library.iitgn.ac.in/resourceguide Indian Institute of Technology Gandhinagar]
 * [http://www.isid.ac.in/~library/lib.htm Indian Statistical Institute (Delhi)]
+* [https://kpssk.org/libguides/subjects/databases.php Konsortium Pusat Sumber Sekolah Kebangsaan (KPSSK - Malaysia)]
 * [http://library.nitrkl.ac.in/libguide/subjects/index.php National Institute of Technology Rourkela (India)]
 * [https://libguides.jgu.edu.in/subjects/index.php O.P. Jindal Global University, Sonipat, Haryana, India]
 * [http://lib.pondiuni.edu.in/sp/subjects/ Pondicherry University Library (India)]
