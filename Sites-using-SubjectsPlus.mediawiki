@@ -2,6 +2,7 @@
 * [https://researchguides.busitema.ac.ug/subjects/index.php Busitema University (Uganda)]
 * [https://www.hksyu.edu.hk/lib/SubjectsPlus/subjects/ Hong Kong Shue Yan University]
 * [http://library.iima.ac.in/subjectguide.html Indian Institute of Management Ahmedabad]
+* [https://nalandakyr.iimk.ac.in/subjects/index.php Nalanda: Library & Information Centre, Indian Institute of Management Kozhikode (India)]
 * [http://library.iitgn.ac.in/resourceguide Indian Institute of Technology Gandhinagar]
 * [http://www.isid.ac.in/~library/lib.htm Indian Statistical Institute (Delhi)]
 * [https://kpssk.org/libguides/subjects/databases.php Konsortium Pusat Sumber Sekolah Kebangsaan (KPSSK - Malaysia)]
@@ -62,7 +63,6 @@ If your site isn't listed, please create a login and add it!  Or send a message 
 * Methodist University
 * Millsaps College
 * Muhlenberg College
-* Nalanda: Library & Information Centre, IIM Kozhikode
 * National University of Science and Technology (Zimbabwe)
 * Northeast Kansas Library System
 * New England College of Optometry
