@@ -23,6 +23,7 @@
 * [https://guides.library.miami.edu University of Miami]
 * [http://spmed.library.miami.edu/subjects/ University of Miami - Medical Campus]
 * [http://library.iitj.ac.in/ssp Indian Institute of Technology Jodhpur]
+* [http://192.168.0.117/sp National Institute of Pharmaceutical Education and Research, Ahmedabad]
 
 If your site isn't listed, please create a login and add it!  Or send a message to the [http://groups.google.com/group/subjectsplus Google Group].
 
