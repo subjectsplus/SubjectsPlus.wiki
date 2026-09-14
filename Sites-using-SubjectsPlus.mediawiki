@@ -22,6 +22,7 @@
 * [http://vodici.pef.uni-lj.si/ University of Ljubljana - Faculty of Education Library]
 * [https://guides.library.miami.edu University of Miami]
 * [http://spmed.library.miami.edu/subjects/ University of Miami - Medical Campus]
+* [http://library.iitj.ac.in/ssp Indian Institute of Technology Jodhpur]
 
 If your site isn't listed, please create a login and add it!  Or send a message to the [http://groups.google.com/group/subjectsplus Google Group].
 
